@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "recipes": [
+    { "key": "minecraft:smelt_iron_ore", "inputItemId": 13, "resultItemId": 1803, "resultCount": 1, "cookTimeMs": 10000 },
+    { "key": "minecraft:smelt_gold_ore", "inputItemId": 18, "resultItemId": 1804, "resultCount": 1, "cookTimeMs": 10000 },
+    { "key": "minecraft:smelt_sand", "inputItemId": 9, "resultItemId": 11, "resultCount": 1, "cookTimeMs": 10000 },
+    { "key": "game:fire_bricks", "inputItemId": 4, "resultItemId": 54, "resultCount": 1, "cookTimeMs": 10000 },
+    { "key": "minecraft:smelt_cobblestone", "inputItemId": 8, "resultItemId": 2, "resultCount": 1, "cookTimeMs": 10000 }
+  ]
+}

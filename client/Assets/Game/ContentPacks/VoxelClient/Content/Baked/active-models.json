@@ -1,0 +1,7550 @@
+{
+  "format": 2,
+  "models": [
+    {
+      "itemId": 1,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/bedrock",
+        "minecraft:block/bedrock",
+        "minecraft:block/bedrock",
+        "minecraft:block/bedrock",
+        "minecraft:block/bedrock",
+        "minecraft:block/bedrock"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/bedrock",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/bedrock",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/bedrock",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/bedrock",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/bedrock",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/bedrock",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 2,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/stone",
+        "minecraft:block/stone",
+        "minecraft:block/stone",
+        "minecraft:block/stone",
+        "minecraft:block/stone",
+        "minecraft:block/stone"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/stone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/stone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/stone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/stone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/stone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/stone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 3,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/grass_block_side",
+        "minecraft:block/grass_block_side",
+        "minecraft:block/grass_block_top",
+        "minecraft:block/dirt",
+        "minecraft:block/grass_block_side",
+        "minecraft:block/grass_block_side"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/grass_block_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/grass_block_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/grass_block_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/grass_block_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/grass_block_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 4,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/dirt",
+        "minecraft:block/dirt",
+        "minecraft:block/dirt",
+        "minecraft:block/dirt",
+        "minecraft:block/dirt",
+        "minecraft:block/dirt"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/dirt",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 5,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/oak_log",
+        "minecraft:block/oak_log",
+        "minecraft:block/oak_log_top",
+        "minecraft:block/oak_log_top",
+        "minecraft:block/oak_log",
+        "minecraft:block/oak_log"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/oak_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/oak_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 6,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/oak_leaves",
+        "minecraft:block/oak_leaves",
+        "minecraft:block/oak_leaves",
+        "minecraft:block/oak_leaves",
+        "minecraft:block/oak_leaves",
+        "minecraft:block/oak_leaves"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 7,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/oak_planks",
+        "minecraft:block/oak_planks",
+        "minecraft:block/oak_planks",
+        "minecraft:block/oak_planks",
+        "minecraft:block/oak_planks",
+        "minecraft:block/oak_planks"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 8,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/cobblestone",
+        "minecraft:block/cobblestone",
+        "minecraft:block/cobblestone",
+        "minecraft:block/cobblestone",
+        "minecraft:block/cobblestone",
+        "minecraft:block/cobblestone"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 9,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/sand",
+        "minecraft:block/sand",
+        "minecraft:block/sand",
+        "minecraft:block/sand",
+        "minecraft:block/sand",
+        "minecraft:block/sand"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/sand",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/sand",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/sand",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/sand",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/sand",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/sand",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 10,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/gravel",
+        "minecraft:block/gravel",
+        "minecraft:block/gravel",
+        "minecraft:block/gravel",
+        "minecraft:block/gravel",
+        "minecraft:block/gravel"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/gravel",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/gravel",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/gravel",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/gravel",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/gravel",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/gravel",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 11,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/glass",
+        "minecraft:block/glass",
+        "minecraft:block/glass",
+        "minecraft:block/glass",
+        "minecraft:block/glass",
+        "minecraft:block/glass"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/glass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/glass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/glass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/glass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/glass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/glass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 12,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/coal_ore",
+        "minecraft:block/coal_ore",
+        "minecraft:block/coal_ore",
+        "minecraft:block/coal_ore",
+        "minecraft:block/coal_ore",
+        "minecraft:block/coal_ore"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/coal_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/coal_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/coal_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/coal_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/coal_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/coal_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 13,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/iron_ore",
+        "minecraft:block/iron_ore",
+        "minecraft:block/iron_ore",
+        "minecraft:block/iron_ore",
+        "minecraft:block/iron_ore",
+        "minecraft:block/iron_ore"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/iron_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/iron_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/iron_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/iron_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/iron_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/iron_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 14,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/crafting_table_side",
+        "minecraft:block/crafting_table_front",
+        "minecraft:block/crafting_table_top",
+        "minecraft:block/oak_planks",
+        "minecraft:block/crafting_table_side",
+        "minecraft:block/crafting_table_side"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/crafting_table_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/crafting_table_front",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/crafting_table_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/crafting_table_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/crafting_table_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 15,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/furnace_side",
+        "minecraft:block/furnace_front",
+        "minecraft:block/furnace_top",
+        "minecraft:block/furnace_top",
+        "minecraft:block/furnace_side",
+        "minecraft:block/furnace_side"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/furnace_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/furnace_front",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/furnace_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/furnace_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/furnace_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/furnace_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 16,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/obsidian",
+        "minecraft:block/obsidian",
+        "minecraft:block/obsidian",
+        "minecraft:block/obsidian",
+        "minecraft:block/obsidian",
+        "minecraft:block/obsidian"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/obsidian",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/obsidian",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/obsidian",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/obsidian",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/obsidian",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/obsidian",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 17,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/chest_side",
+        "minecraft:block/chest_front",
+        "minecraft:block/chest_top",
+        "minecraft:block/chest_bottom",
+        "minecraft:block/chest_side",
+        "minecraft:block/chest_back"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/chest_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/chest_front",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/chest_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/chest_bottom",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/chest_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/chest_back",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 18,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/gold_ore",
+        "minecraft:block/gold_ore",
+        "minecraft:block/gold_ore",
+        "minecraft:block/gold_ore",
+        "minecraft:block/gold_ore",
+        "minecraft:block/gold_ore"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/gold_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/gold_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/gold_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/gold_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/gold_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/gold_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 19,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/diamond_ore",
+        "minecraft:block/diamond_ore",
+        "minecraft:block/diamond_ore",
+        "minecraft:block/diamond_ore",
+        "minecraft:block/diamond_ore",
+        "minecraft:block/diamond_ore"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/diamond_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/diamond_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/diamond_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/diamond_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/diamond_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/diamond_ore",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 20,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/spruce_log",
+        "minecraft:block/spruce_log",
+        "minecraft:block/spruce_log_top",
+        "minecraft:block/spruce_log_top",
+        "minecraft:block/spruce_log",
+        "minecraft:block/spruce_log"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/spruce_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/spruce_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/spruce_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/spruce_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/spruce_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/spruce_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 21,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/spruce_planks",
+        "minecraft:block/spruce_planks",
+        "minecraft:block/spruce_planks",
+        "minecraft:block/spruce_planks",
+        "minecraft:block/spruce_planks",
+        "minecraft:block/spruce_planks"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/spruce_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/spruce_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/spruce_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/spruce_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/spruce_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/spruce_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 22,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/spruce_leaves",
+        "minecraft:block/spruce_leaves",
+        "minecraft:block/spruce_leaves",
+        "minecraft:block/spruce_leaves",
+        "minecraft:block/spruce_leaves",
+        "minecraft:block/spruce_leaves"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/spruce_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/spruce_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/spruce_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/spruce_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/spruce_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/spruce_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 23,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/birch_log",
+        "minecraft:block/birch_log",
+        "minecraft:block/birch_log_top",
+        "minecraft:block/birch_log_top",
+        "minecraft:block/birch_log",
+        "minecraft:block/birch_log"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/birch_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/birch_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/birch_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/birch_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/birch_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/birch_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 24,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/birch_planks",
+        "minecraft:block/birch_planks",
+        "minecraft:block/birch_planks",
+        "minecraft:block/birch_planks",
+        "minecraft:block/birch_planks",
+        "minecraft:block/birch_planks"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/birch_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/birch_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/birch_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/birch_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/birch_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/birch_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 25,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/birch_leaves",
+        "minecraft:block/birch_leaves",
+        "minecraft:block/birch_leaves",
+        "minecraft:block/birch_leaves",
+        "minecraft:block/birch_leaves",
+        "minecraft:block/birch_leaves"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/birch_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/birch_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/birch_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/birch_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/birch_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/birch_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 26,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/dark_oak_log",
+        "minecraft:block/dark_oak_log",
+        "minecraft:block/dark_oak_log_top",
+        "minecraft:block/dark_oak_log_top",
+        "minecraft:block/dark_oak_log",
+        "minecraft:block/dark_oak_log"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/dark_oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/dark_oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/dark_oak_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/dark_oak_log_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/dark_oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/dark_oak_log",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 27,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/dark_oak_planks",
+        "minecraft:block/dark_oak_planks",
+        "minecraft:block/dark_oak_planks",
+        "minecraft:block/dark_oak_planks",
+        "minecraft:block/dark_oak_planks",
+        "minecraft:block/dark_oak_planks"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/dark_oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/dark_oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/dark_oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/dark_oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/dark_oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/dark_oak_planks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 28,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/dark_oak_leaves",
+        "minecraft:block/dark_oak_leaves",
+        "minecraft:block/dark_oak_leaves",
+        "minecraft:block/dark_oak_leaves",
+        "minecraft:block/dark_oak_leaves",
+        "minecraft:block/dark_oak_leaves"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/dark_oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/dark_oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/dark_oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/dark_oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/dark_oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/dark_oak_leaves",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 29,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/white_wool",
+        "minecraft:block/white_wool",
+        "minecraft:block/white_wool",
+        "minecraft:block/white_wool",
+        "minecraft:block/white_wool",
+        "minecraft:block/white_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/white_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/white_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/white_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/white_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/white_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/white_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 30,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/black_wool",
+        "minecraft:block/black_wool",
+        "minecraft:block/black_wool",
+        "minecraft:block/black_wool",
+        "minecraft:block/black_wool",
+        "minecraft:block/black_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/black_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/black_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/black_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/black_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/black_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/black_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 31,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/gray_wool",
+        "minecraft:block/gray_wool",
+        "minecraft:block/gray_wool",
+        "minecraft:block/gray_wool",
+        "minecraft:block/gray_wool",
+        "minecraft:block/gray_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/gray_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/gray_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/gray_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/gray_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/gray_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/gray_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 32,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/red_wool",
+        "minecraft:block/red_wool",
+        "minecraft:block/red_wool",
+        "minecraft:block/red_wool",
+        "minecraft:block/red_wool",
+        "minecraft:block/red_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/red_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/red_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/red_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/red_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/red_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/red_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 33,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/orange_wool",
+        "minecraft:block/orange_wool",
+        "minecraft:block/orange_wool",
+        "minecraft:block/orange_wool",
+        "minecraft:block/orange_wool",
+        "minecraft:block/orange_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/orange_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/orange_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/orange_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/orange_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/orange_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/orange_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 34,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/yellow_wool",
+        "minecraft:block/yellow_wool",
+        "minecraft:block/yellow_wool",
+        "minecraft:block/yellow_wool",
+        "minecraft:block/yellow_wool",
+        "minecraft:block/yellow_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/yellow_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/yellow_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/yellow_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/yellow_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/yellow_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/yellow_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 35,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/green_wool",
+        "minecraft:block/green_wool",
+        "minecraft:block/green_wool",
+        "minecraft:block/green_wool",
+        "minecraft:block/green_wool",
+        "minecraft:block/green_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/green_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/green_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/green_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/green_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/green_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/green_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 36,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/cyan_wool",
+        "minecraft:block/cyan_wool",
+        "minecraft:block/cyan_wool",
+        "minecraft:block/cyan_wool",
+        "minecraft:block/cyan_wool",
+        "minecraft:block/cyan_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/cyan_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/cyan_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/cyan_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/cyan_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/cyan_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/cyan_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 37,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/blue_wool",
+        "minecraft:block/blue_wool",
+        "minecraft:block/blue_wool",
+        "minecraft:block/blue_wool",
+        "minecraft:block/blue_wool",
+        "minecraft:block/blue_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/blue_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/blue_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/blue_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/blue_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/blue_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/blue_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 38,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/purple_wool",
+        "minecraft:block/purple_wool",
+        "minecraft:block/purple_wool",
+        "minecraft:block/purple_wool",
+        "minecraft:block/purple_wool",
+        "minecraft:block/purple_wool"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/purple_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/purple_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/purple_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/purple_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/purple_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/purple_wool",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 39,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/cactus_side",
+        "minecraft:block/cactus_side",
+        "minecraft:block/cactus_top",
+        "minecraft:block/cactus_bottom",
+        "minecraft:block/cactus_side",
+        "minecraft:block/cactus_side"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/cactus_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/cactus_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/cactus_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/cactus_bottom",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/cactus_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/cactus_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 40,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/grass",
+        "minecraft:block/grass",
+        "minecraft:block/grass",
+        "minecraft:block/grass",
+        "minecraft:block/grass",
+        "minecraft:block/grass"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/grass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/grass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/grass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/grass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/grass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/grass",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 41,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/poppy",
+        "minecraft:block/poppy",
+        "minecraft:block/poppy",
+        "minecraft:block/poppy",
+        "minecraft:block/poppy",
+        "minecraft:block/poppy"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/poppy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/poppy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/poppy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/poppy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/poppy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/poppy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 42,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/dandelion",
+        "minecraft:block/dandelion",
+        "minecraft:block/dandelion",
+        "minecraft:block/dandelion",
+        "minecraft:block/dandelion",
+        "minecraft:block/dandelion"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/dandelion",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/dandelion",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/dandelion",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/dandelion",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/dandelion",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/dandelion",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 43,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/blue_orchid",
+        "minecraft:block/blue_orchid",
+        "minecraft:block/blue_orchid",
+        "minecraft:block/blue_orchid",
+        "minecraft:block/blue_orchid",
+        "minecraft:block/blue_orchid"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/blue_orchid",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/blue_orchid",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/blue_orchid",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/blue_orchid",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/blue_orchid",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/blue_orchid",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 44,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/allium",
+        "minecraft:block/allium",
+        "minecraft:block/allium",
+        "minecraft:block/allium",
+        "minecraft:block/allium",
+        "minecraft:block/allium"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/allium",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/allium",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/allium",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/allium",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/allium",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/allium",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 45,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/azure_bluet",
+        "minecraft:block/azure_bluet",
+        "minecraft:block/azure_bluet",
+        "minecraft:block/azure_bluet",
+        "minecraft:block/azure_bluet",
+        "minecraft:block/azure_bluet"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/azure_bluet",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/azure_bluet",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/azure_bluet",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/azure_bluet",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/azure_bluet",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/azure_bluet",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 46,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/oxeye_daisy",
+        "minecraft:block/oxeye_daisy",
+        "minecraft:block/oxeye_daisy",
+        "minecraft:block/oxeye_daisy",
+        "minecraft:block/oxeye_daisy",
+        "minecraft:block/oxeye_daisy"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/oxeye_daisy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/oxeye_daisy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/oxeye_daisy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/oxeye_daisy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/oxeye_daisy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/oxeye_daisy",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 47,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/gold_block",
+        "minecraft:block/gold_block",
+        "minecraft:block/gold_block",
+        "minecraft:block/gold_block",
+        "minecraft:block/gold_block",
+        "minecraft:block/gold_block"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/gold_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/gold_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/gold_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/gold_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/gold_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/gold_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 48,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/diamond_block",
+        "minecraft:block/diamond_block",
+        "minecraft:block/diamond_block",
+        "minecraft:block/diamond_block",
+        "minecraft:block/diamond_block",
+        "minecraft:block/diamond_block"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/diamond_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/diamond_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/diamond_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/diamond_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/diamond_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/diamond_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 49,
+      "generated": true,
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/oak_door"
+      ]
+    },
+    {
+      "itemId": 50,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/tnt_side",
+        "minecraft:block/tnt_side",
+        "minecraft:block/tnt_top",
+        "minecraft:block/tnt_bottom",
+        "minecraft:block/tnt_side",
+        "minecraft:block/tnt_side"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/tnt_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/tnt_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/tnt_top",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/tnt_bottom",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/tnt_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/tnt_side",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 51,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/netherite_block",
+        "minecraft:block/netherite_block",
+        "minecraft:block/netherite_block",
+        "minecraft:block/netherite_block",
+        "minecraft:block/netherite_block",
+        "minecraft:block/netherite_block"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/netherite_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/netherite_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/netherite_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/netherite_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/netherite_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/netherite_block",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 52,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/stone_bricks",
+        "minecraft:block/stone_bricks",
+        "minecraft:block/stone_bricks",
+        "minecraft:block/stone_bricks",
+        "minecraft:block/stone_bricks",
+        "minecraft:block/stone_bricks"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/stone_bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/stone_bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/stone_bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/stone_bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/stone_bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/stone_bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 53,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/sandstone",
+        "minecraft:block/sandstone",
+        "minecraft:block/sandstone",
+        "minecraft:block/sandstone",
+        "minecraft:block/sandstone",
+        "minecraft:block/sandstone"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/sandstone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/sandstone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/sandstone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/sandstone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/sandstone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/sandstone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 54,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/bricks",
+        "minecraft:block/bricks",
+        "minecraft:block/bricks",
+        "minecraft:block/bricks",
+        "minecraft:block/bricks",
+        "minecraft:block/bricks"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/bricks",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 55,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/mossy_cobblestone",
+        "minecraft:block/mossy_cobblestone",
+        "minecraft:block/mossy_cobblestone",
+        "minecraft:block/mossy_cobblestone",
+        "minecraft:block/mossy_cobblestone",
+        "minecraft:block/mossy_cobblestone"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/mossy_cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/mossy_cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/mossy_cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/mossy_cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/mossy_cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/mossy_cobblestone",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 57,
+      "generated": false,
+      "guiLight": "side",
+      "textureKeys": [
+        "north",
+        "south",
+        "up",
+        "down",
+        "west",
+        "east"
+      ],
+      "textureValues": [
+        "minecraft:block/snow",
+        "minecraft:block/snow",
+        "minecraft:block/snow",
+        "minecraft:block/snow",
+        "minecraft:block/snow",
+        "minecraft:block/snow"
+      ],
+      "gui": {
+        "rotation": {
+          "x": 28,
+          "y": 42,
+          "z": 0
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 0.62,
+          "y": 0.62,
+          "z": 0.62
+        }
+      },
+      "elements": [
+        {
+          "from": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 16,
+            "z": 16
+          },
+          "shade": true,
+          "faces": [
+            {
+              "direction": "north",
+              "texture": "minecraft:block/snow",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "south",
+              "texture": "minecraft:block/snow",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "up",
+              "texture": "minecraft:block/snow",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "down",
+              "texture": "minecraft:block/snow",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "west",
+              "texture": "minecraft:block/snow",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            },
+            {
+              "direction": "east",
+              "texture": "minecraft:block/snow",
+              "uv": {
+                "x": 0,
+                "y": 0,
+                "z": 16,
+                "w": 16
+              },
+              "rotation": 0,
+              "tintIndex": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": 501,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/wooden_sword"
+      ]
+    },
+    {
+      "itemId": 502,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/stone_sword"
+      ]
+    },
+    {
+      "itemId": 503,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_sword"
+      ]
+    },
+    {
+      "itemId": 504,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_sword"
+      ]
+    },
+    {
+      "itemId": 505,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_sword"
+      ]
+    },
+    {
+      "itemId": 601,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/golden_helmet"
+      ]
+    },
+    {
+      "itemId": 602,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/golden_chestplate"
+      ]
+    },
+    {
+      "itemId": 603,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/golden_leggings"
+      ]
+    },
+    {
+      "itemId": 604,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/golden_boots"
+      ]
+    },
+    {
+      "itemId": 605,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_helmet"
+      ]
+    },
+    {
+      "itemId": 606,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_chestplate"
+      ]
+    },
+    {
+      "itemId": 607,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_leggings"
+      ]
+    },
+    {
+      "itemId": 608,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_boots"
+      ]
+    },
+    {
+      "itemId": 609,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_helmet"
+      ]
+    },
+    {
+      "itemId": 610,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_chestplate"
+      ]
+    },
+    {
+      "itemId": 611,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_leggings"
+      ]
+    },
+    {
+      "itemId": 612,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_boots"
+      ]
+    },
+    {
+      "itemId": 613,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_helmet"
+      ]
+    },
+    {
+      "itemId": 614,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_chestplate"
+      ]
+    },
+    {
+      "itemId": 615,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_leggings"
+      ]
+    },
+    {
+      "itemId": 616,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_boots"
+      ]
+    },
+    {
+      "itemId": 1101,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/wooden_pickaxe"
+      ]
+    },
+    {
+      "itemId": 1102,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/stone_pickaxe"
+      ]
+    },
+    {
+      "itemId": 1103,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_pickaxe"
+      ]
+    },
+    {
+      "itemId": 1104,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_pickaxe"
+      ]
+    },
+    {
+      "itemId": 1105,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_pickaxe"
+      ]
+    },
+    {
+      "itemId": 1201,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/wooden_axe"
+      ]
+    },
+    {
+      "itemId": 1202,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/stone_axe"
+      ]
+    },
+    {
+      "itemId": 1203,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_axe"
+      ]
+    },
+    {
+      "itemId": 1204,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_axe"
+      ]
+    },
+    {
+      "itemId": 1205,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_axe"
+      ]
+    },
+    {
+      "itemId": 1301,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/wooden_shovel"
+      ]
+    },
+    {
+      "itemId": 1302,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/stone_shovel"
+      ]
+    },
+    {
+      "itemId": 1303,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_shovel"
+      ]
+    },
+    {
+      "itemId": 1304,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond_shovel"
+      ]
+    },
+    {
+      "itemId": 1305,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_shovel"
+      ]
+    },
+    {
+      "itemId": 1405,
+      "generated": true,
+      "resolvedParent": "item/handheld",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_hoe"
+      ]
+    },
+    {
+      "itemId": 1701,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/apple"
+      ]
+    },
+    {
+      "itemId": 1702,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/bread"
+      ]
+    },
+    {
+      "itemId": 1703,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/carrot"
+      ]
+    },
+    {
+      "itemId": 1704,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/potato"
+      ]
+    },
+    {
+      "itemId": 1705,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/cooked_beef"
+      ]
+    },
+    {
+      "itemId": 1706,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/cooked_chicken"
+      ]
+    },
+    {
+      "itemId": 1707,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/golden_apple"
+      ]
+    },
+    {
+      "itemId": 1801,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/stick"
+      ]
+    },
+    {
+      "itemId": 1802,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/coal"
+      ]
+    },
+    {
+      "itemId": 1803,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/iron_ingot"
+      ]
+    },
+    {
+      "itemId": 1804,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/gold_ingot"
+      ]
+    },
+    {
+      "itemId": 1805,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/diamond"
+      ]
+    },
+    {
+      "itemId": 1807,
+      "generated": true,
+      "resolvedParent": "item/generated",
+      "textureKeys": [
+        "layer0"
+      ],
+      "textureValues": [
+        "minecraft:item/netherite_scrap"
+      ]
+    }
+  ]
+}

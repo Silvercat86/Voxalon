@@ -1,0 +1,241 @@
+Unity path	Published source	Dimensions or format
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/furnace.png	Original procedural PNG	256x256
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/armor_empty.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/armor_full.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/armor_half.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/gold_coin.png	Original procedural PNG	32x32
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/heart_empty.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/heart_full.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/heart_half.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/hunger_empty.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Hud/Primitives/hunger_full.png	Original procedural PNG	9x9
+Assets/Game/ContentPacks/VoxalonOnline/Content/Gui/CustomGui/Hud/Primitives/meteor_arrow.png	Original procedural PNG	32x32
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/inventory.png	Original procedural PNG	256x256
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/button_pressed.png	Original procedural PNG	200x20
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/button.png	Original procedural PNG	200x20
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/empty_armor_slot_boots.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/empty_armor_slot_chestplate.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/empty_armor_slot_helmet.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/empty_armor_slot_leggings.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/empty_armor_slot_shield.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/furnace_arrow.png	Original procedural PNG	24x17
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/furnace_fire.png	Original procedural PNG	14x14
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/panel.png	Original procedural PNG	12x12
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/selection.png	Original procedural PNG	24x24
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/slot.png	Original procedural PNG	18x18
+Assets/Game/ContentPacks/VoxelClient/Content/Gui/CustomGui/Primitives/toolbelt.png	Original procedural PNG	122x22
+Assets/Game/ContentPacks/VoxalonOnline/Content/Gui/CustomGui/voxalon_logo.png	Original procedural PNG	1062x240
+Assets/Game/ContentPacks/VoxelClient/Skins/DefaultSkin.png	Original procedural PNG	64x64
+Assets/Game/ContentPacks/VoxelClient/Content/Baked/active-models.json	Original models synthesized from the game catalog	106 entries
+Assets/Game/ContentPacks/VoxelClient/Content/Colormap/foliage.png	Original procedural PNG	256x256
+Assets/Game/ContentPacks/VoxelClient/Content/Colormap/grass.png	Original procedural PNG	256x256
+Assets/Game/ContentPacks/VoxelClient/Content/MinecraftData/assets/minecraft/textures/entity/chest/normal.png	Original procedural PNG	64x64
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/diamond_layer_1.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/diamond_layer_2.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/gold_layer_1.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/gold_layer_2.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/iron_layer_1.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/iron_layer_2.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/netherite_layer_1.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Armor/netherite_layer_2.png	Original procedural PNG	64x32
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/allium.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/azure_bluet.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/bedrock.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/birch_leaves.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/birch_log_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/birch_log.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/birch_planks.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/black_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/blue_orchid.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/blue_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/bricks.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/cactus_bottom.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/cactus_side.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/cactus_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/chest_back.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/chest_bottom.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/chest_front.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/chest_side.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/chest_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/coal_ore.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/cobblestone.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/crafting_table_front.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/crafting_table_side.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/crafting_table_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/cyan_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/dandelion.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/dark_oak_leaves.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/dark_oak_log_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/dark_oak_log.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/dark_oak_planks.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/diamond_block.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/diamond_ore.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/dirt.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/furnace_front.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/furnace_side.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/furnace_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/glass.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/gold_block.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/gold_ore.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/grass_block_side_overlay.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/grass_block_side.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/grass_block_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/grass.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/gravel.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/gray_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/green_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/iron_ore.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/mossy_cobblestone.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/netherite_block.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oak_door_bottom.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oak_door_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oak_leaves.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oak_log_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oak_log.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oak_planks.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/obsidian.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/orange_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/oxeye_daisy.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/poppy.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/purple_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/red_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/sand.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/sandstone_bottom.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/sandstone_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/sandstone.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/snow.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/spruce_leaves.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/spruce_log_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/spruce_log.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/spruce_planks.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/stone_bricks.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/stone.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/tnt_bottom.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/tnt_side.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/tnt_top.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/white_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Block/yellow_wool.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/apple.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/bread.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/carrot.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/coal.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/cooked_beef.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/cooked_chicken.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_axe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_boots.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_chestplate.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_helmet.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_leggings.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_pickaxe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_shovel.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond_sword.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/diamond.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/gold_ingot.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/golden_apple.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/golden_boots.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/golden_chestplate.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/golden_helmet.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/golden_leggings.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_axe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_boots.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_chestplate.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_helmet.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_ingot.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_leggings.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_pickaxe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_shovel.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/iron_sword.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_axe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_boots.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_chestplate.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_helmet.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_hoe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_leggings.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_pickaxe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_scrap.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_shovel.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/netherite_sword.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/oak_door.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/potato.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/stick.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/stone_axe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/stone_pickaxe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/stone_shovel.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/stone_sword.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/wooden_axe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/wooden_pickaxe.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/wooden_shovel.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Content/Textures/Item/wooden_sword.png	Original procedural PNG	16x16
+Assets/Game/ContentPacks/VoxelClient/Sounds/Blocks/Default.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Blocks/Stone.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Blocks/Wood.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/block/chest/open.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/block/wooden_door/close.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/block/wooden_door/open.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/damage/fallbig.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/damage/fallsmall.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/damage/hit1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/damage/hit2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/damage/hit3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/grass1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/grass2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/grass3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/grass4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/gravel1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/gravel2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/gravel3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/gravel4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/sand1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/sand2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/sand3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/sand4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/stone1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/stone2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/stone3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/stone4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/wood1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/wood2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/wood3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/dig/wood4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/strong1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/strong2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/strong3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/strong4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/weak1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/weak2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/weak3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/entity/player/attack/weak4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/random/click.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/random/pop.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/random/successful_hit.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/grass1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/grass2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/grass3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/grass4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/gravel1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/gravel2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/gravel3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/gravel4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/sand1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/sand2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/sand3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/sand4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/stone1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/stone2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/stone3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/stone4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/wood1.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/wood2.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/wood3.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/ContentPacks/VoxelClient/Sounds/Minecraft116/step/wood4.wav	Original synthesized mono PCM	22050 Hz
+Assets/Game/Textures/destroy_stage_0.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_1.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_2.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_3.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_4.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_5.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_6.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_7.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_8.png	Original procedural PNG	32x32
+Assets/Game/Textures/destroy_stage_9.png	Original procedural PNG	32x32
+Assets/Game/Textures/Sprite-0001.png	Original procedural PNG	128x128

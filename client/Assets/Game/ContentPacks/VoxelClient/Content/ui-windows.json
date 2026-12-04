@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "windows": [
+    { "key": "inventory", "title": "Инвентарь", "titleEn": "Inventory", "width": 1240, "height": 720 },
+    { "key": "crafting", "title": "Крафт", "titleEn": "Crafting", "width": 1240, "height": 720 },
+    { "key": "chest", "title": "Сундук", "titleEn": "Chest", "width": 1240, "height": 720 },
+    { "key": "furnace", "title": "Печь", "titleEn": "Furnace", "width": 1240, "height": 720 },
+    { "key": "trader", "title": "Торговля", "titleEn": "Trading", "width": 1240, "height": 720 }
+  ]
+}

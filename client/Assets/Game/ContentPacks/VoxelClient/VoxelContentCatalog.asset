@@ -1,0 +1,807 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bccadc3e328bc0248a7fe3ad67cf86f3, type: 3}
+  m_Name: VoxelContentCatalog
+  m_EditorClassIdentifier: Game.Runtime::GameContentCatalog
+  entries:
+  - key: Content/Baked/active-models
+    asset: {fileID: 4900000, guid: df1a2daa8b0061c42adb2e00ddd5c863, type: 3}
+    order: 0
+  - key: Content/base-content
+    asset: {fileID: 4900000, guid: 897f9435ff423d241b2b0a0e83ead4e7, type: 3}
+    order: 0
+  - key: Content/Colormap/foliage
+    asset: {fileID: 2800000, guid: 9c29e4200c0badd4ab2b708af9bcb177, type: 3}
+    order: 0
+  - key: Content/Colormap/grass
+    asset: {fileID: 2800000, guid: 10e8d9d6daaa6c149bc23c1485d966af, type: 3}
+    order: 0
+  - key: Content/Furnace/fuels
+    asset: {fileID: 4900000, guid: 90b5ae88349a2de44b40b30266226c65, type: 3}
+    order: 0
+  - key: Content/Furnace/furnace-recipes
+    asset: {fileID: 4900000, guid: 252573918e7755947a7d4f83049f96cf, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/furnace
+    asset: {fileID: 2800000, guid: f1ec2bd1877d4b71b788430d58f93895, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/armor_empty
+    asset: {fileID: 21300000, guid: ef665b04e76440fdac1fcbcaa3e33f18, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/armor_empty
+    asset: {fileID: 2800000, guid: ef665b04e76440fdac1fcbcaa3e33f18, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/armor_full
+    asset: {fileID: 21300000, guid: dc412a55c3ac416681d371f1283c0f92, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/armor_full
+    asset: {fileID: 2800000, guid: dc412a55c3ac416681d371f1283c0f92, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/armor_half
+    asset: {fileID: 21300000, guid: 86fa3c1406f24af399e9ebb6352dd76f, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/armor_half
+    asset: {fileID: 2800000, guid: 86fa3c1406f24af399e9ebb6352dd76f, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/gold_coin
+    asset: {fileID: 21300000, guid: f841f7824cbfe3e4b9e43e47138d11fd, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/gold_coin
+    asset: {fileID: 2800000, guid: f841f7824cbfe3e4b9e43e47138d11fd, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/heart_empty
+    asset: {fileID: 2800000, guid: 78ca2a30b224476ebdb8dd6172e245c0, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/heart_empty
+    asset: {fileID: 21300000, guid: 78ca2a30b224476ebdb8dd6172e245c0, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/heart_full
+    asset: {fileID: 21300000, guid: 1990dfddcde54537ac964fb854304833, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/heart_full
+    asset: {fileID: 2800000, guid: 1990dfddcde54537ac964fb854304833, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/heart_half
+    asset: {fileID: 2800000, guid: 6b99a1e723a744a8b971b0977e771b51, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/heart_half
+    asset: {fileID: 21300000, guid: 6b99a1e723a744a8b971b0977e771b51, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/hunger_empty
+    asset: {fileID: 2800000, guid: 165cc318fd274d6b916a1eed19e6fbe6, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/hunger_empty
+    asset: {fileID: 21300000, guid: 165cc318fd274d6b916a1eed19e6fbe6, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Hud/Primitives/hunger_full
+    asset: {fileID: 21300000, guid: 626d117a3f0f4dd8886855c7e13a5a33, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/hunger_full
+    asset: {fileID: 2800000, guid: 626d117a3f0f4dd8886855c7e13a5a33, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/inventory
+    asset: {fileID: 2800000, guid: c2cbd6d5803c405e848a656ed44de518, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/button
+    asset: {fileID: 21300000, guid: 6805fe9d2695405aa764e7c91023ad6f, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/button
+    asset: {fileID: 2800000, guid: 6805fe9d2695405aa764e7c91023ad6f, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/button_pressed
+    asset: {fileID: 2800000, guid: 5b7e0ebdaca943f4868a645339ca45d4, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/button_pressed
+    asset: {fileID: 21300000, guid: 5b7e0ebdaca943f4868a645339ca45d4, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_boots
+    asset: {fileID: 2800000, guid: f443f491c14c41e3bc7e124d4c09465d, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_boots
+    asset: {fileID: 21300000, guid: f443f491c14c41e3bc7e124d4c09465d, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_chestplate
+    asset: {fileID: 2800000, guid: 0a5e84deea6e493f8d57899b859e33cc, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_chestplate
+    asset: {fileID: 21300000, guid: 0a5e84deea6e493f8d57899b859e33cc, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_helmet
+    asset: {fileID: 21300000, guid: 7b50e0ca88f64b87bd6442a0b74bfc2b, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_helmet
+    asset: {fileID: 2800000, guid: 7b50e0ca88f64b87bd6442a0b74bfc2b, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_leggings
+    asset: {fileID: 21300000, guid: a7ba726937cf4464833f795b6f3fc217, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_leggings
+    asset: {fileID: 2800000, guid: a7ba726937cf4464833f795b6f3fc217, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_shield
+    asset: {fileID: 21300000, guid: be773d8fed324d8bbb54d0f6ffaa3b5f, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/empty_armor_slot_shield
+    asset: {fileID: 2800000, guid: be773d8fed324d8bbb54d0f6ffaa3b5f, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/furnace_arrow
+    asset: {fileID: 2800000, guid: 8ffb08a5723b497fb9dfcecaf568163f, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/furnace_arrow
+    asset: {fileID: 21300000, guid: 8ffb08a5723b497fb9dfcecaf568163f, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/furnace_fire
+    asset: {fileID: 21300000, guid: f501e34955a84a4caad718e1d77aa197, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/furnace_fire
+    asset: {fileID: 2800000, guid: f501e34955a84a4caad718e1d77aa197, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/panel
+    asset: {fileID: 21300000, guid: 35afa38ad60d4b15bc9856678b252365, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/panel
+    asset: {fileID: 2800000, guid: 35afa38ad60d4b15bc9856678b252365, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/selection
+    asset: {fileID: 2800000, guid: c9bb2a6dd73b4affa913fa167743932f, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/selection
+    asset: {fileID: 21300000, guid: c9bb2a6dd73b4affa913fa167743932f, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/slot
+    asset: {fileID: 2800000, guid: 6d227208bb684648bed5ba4c9e82baa0, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/slot
+    asset: {fileID: 21300000, guid: 6d227208bb684648bed5ba4c9e82baa0, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/Primitives/toolbelt
+    asset: {fileID: 2800000, guid: 81b3c5aee33d48929bc89eb2dd8b1edc, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Primitives/toolbelt
+    asset: {fileID: 21300000, guid: 81b3c5aee33d48929bc89eb2dd8b1edc, type: 3}
+    order: 1
+  - key: Content/LootTables/blocks
+    asset: {fileID: 4900000, guid: 88d9c39381464adc92c115209c966b51, type: 3}
+    order: 0
+  - key: Content/MinecraftData/assets/minecraft/textures/entity/chest/normal
+    asset: {fileID: 2800000, guid: e75b5cead7bf8994da0674451971e84a, type: 3}
+    order: 0
+  - key: Content/Recipes/basic
+    asset: {fileID: 4900000, guid: cc3ea64c8e6a8d64bacebe023dc1e9a0, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/diamond_layer_1
+    asset: {fileID: 2800000, guid: 6378a6deafbd4c549927d05319924c4b, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/diamond_layer_2
+    asset: {fileID: 2800000, guid: 01108ba5c8820d141a4c684bb6ae61ec, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/gold_layer_1
+    asset: {fileID: 2800000, guid: 2e5310c8328b9054398981cdbb883a45, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/gold_layer_2
+    asset: {fileID: 2800000, guid: 12fb668c20a368d44b5f2838afcbb81b, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/iron_layer_1
+    asset: {fileID: 2800000, guid: cc03e5bdbcf43a046bd4dbace9c38871, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/iron_layer_2
+    asset: {fileID: 2800000, guid: 0a4d6ce72e40008448325c13c5cd7e31, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/netherite_layer_1
+    asset: {fileID: 2800000, guid: af07fee85cc3d2547a4e8e96633c0e23, type: 3}
+    order: 0
+  - key: Content/Textures/Armor/netherite_layer_2
+    asset: {fileID: 2800000, guid: 721ad6fd8c900f8468150399cb533b8b, type: 3}
+    order: 0
+  - key: Content/Textures/Block/allium
+    asset: {fileID: 2800000, guid: 72e7857105263144ea1ad8569b9ea509, type: 3}
+    order: 0
+  - key: Content/Textures/Block/azure_bluet
+    asset: {fileID: 2800000, guid: d8b7e5aad2711b942a02ccdec4d22b4d, type: 3}
+    order: 0
+  - key: Content/Textures/Block/bedrock
+    asset: {fileID: 2800000, guid: 569c23c07f490384facb31b5afe0ff22, type: 3}
+    order: 0
+  - key: Content/Textures/Block/birch_leaves
+    asset: {fileID: 2800000, guid: 5b0543225bf49d74091a8efc523c89f1, type: 3}
+    order: 0
+  - key: Content/Textures/Block/birch_log
+    asset: {fileID: 2800000, guid: 56c8ddc2f826d2942a882144163b65be, type: 3}
+    order: 0
+  - key: Content/Textures/Block/birch_log_top
+    asset: {fileID: 2800000, guid: c41f26adeee49f0438e11ae9f23ed3ba, type: 3}
+    order: 0
+  - key: Content/Textures/Block/birch_planks
+    asset: {fileID: 2800000, guid: ca71e184b68ae6f438e856ede97e2130, type: 3}
+    order: 0
+  - key: Content/Textures/Block/black_wool
+    asset: {fileID: 2800000, guid: 742bd3bec3507f346a2d6a4a7b1d73bb, type: 3}
+    order: 0
+  - key: Content/Textures/Block/blue_orchid
+    asset: {fileID: 2800000, guid: 337c4d97233de004c9f6297e16c74dd4, type: 3}
+    order: 0
+  - key: Content/Textures/Block/blue_wool
+    asset: {fileID: 2800000, guid: 97779576ac3e7794eb6ae05a2b05fbf4, type: 3}
+    order: 0
+  - key: Content/Textures/Block/bricks
+    asset: {fileID: 2800000, guid: 37777add2e4c75e45829ffe0c5d47401, type: 3}
+    order: 0
+  - key: Content/Textures/Block/cactus_bottom
+    asset: {fileID: 2800000, guid: 8a34ea3c1754f7b4d8005cf441bfd35b, type: 3}
+    order: 0
+  - key: Content/Textures/Block/cactus_side
+    asset: {fileID: 2800000, guid: 318b46fc3637f444aa8e2dbaad88472c, type: 3}
+    order: 0
+  - key: Content/Textures/Block/cactus_top
+    asset: {fileID: 2800000, guid: 4312fb9c147623746a6392d0b1e2751f, type: 3}
+    order: 0
+  - key: Content/Textures/Block/chest_back
+    asset: {fileID: 2800000, guid: 30094bff4d80df44b9542e9a6d861584, type: 3}
+    order: 0
+  - key: Content/Textures/Block/chest_bottom
+    asset: {fileID: 2800000, guid: 4b17c2b23a9d0ae4db0c7bb297bedf42, type: 3}
+    order: 0
+  - key: Content/Textures/Block/chest_front
+    asset: {fileID: 2800000, guid: b4b5321cacd51cb49b4e3e58a57dd268, type: 3}
+    order: 0
+  - key: Content/Textures/Block/chest_side
+    asset: {fileID: 2800000, guid: e2832b1de0b97eb44ad57b2ba645b9ac, type: 3}
+    order: 0
+  - key: Content/Textures/Block/chest_top
+    asset: {fileID: 2800000, guid: f18f815f257240545812531fe8072fbc, type: 3}
+    order: 0
+  - key: Content/Textures/Block/coal_ore
+    asset: {fileID: 2800000, guid: c84dfcc3f5968d943880747b77d308ce, type: 3}
+    order: 0
+  - key: Content/Textures/Block/cobblestone
+    asset: {fileID: 2800000, guid: 871adea945f8f4f46904da608c71452d, type: 3}
+    order: 0
+  - key: Content/Textures/Block/crafting_table_front
+    asset: {fileID: 2800000, guid: cc04af58bbd470c4684fd79f4a46c542, type: 3}
+    order: 0
+  - key: Content/Textures/Block/crafting_table_side
+    asset: {fileID: 2800000, guid: 9c8bbf94e2faff64fbf9b22496fa861e, type: 3}
+    order: 0
+  - key: Content/Textures/Block/crafting_table_top
+    asset: {fileID: 2800000, guid: 2818c60207deae54a9a816ecdc6adf55, type: 3}
+    order: 0
+  - key: Content/Textures/Block/cyan_wool
+    asset: {fileID: 2800000, guid: a670b421671290348a1bdb7a649a8325, type: 3}
+    order: 0
+  - key: Content/Textures/Block/dandelion
+    asset: {fileID: 2800000, guid: 0c477c4b1ad9f884692c92050bc012be, type: 3}
+    order: 0
+  - key: Content/Textures/Block/dark_oak_leaves
+    asset: {fileID: 2800000, guid: 34504beda1c26ae43a926889e1156f1d, type: 3}
+    order: 0
+  - key: Content/Textures/Block/dark_oak_log
+    asset: {fileID: 2800000, guid: c0ab81cf2b40b88488a9b02e7740cb73, type: 3}
+    order: 0
+  - key: Content/Textures/Block/dark_oak_log_top
+    asset: {fileID: 2800000, guid: af02bc2df1a8e6b479febda8a3ae3652, type: 3}
+    order: 0
+  - key: Content/Textures/Block/dark_oak_planks
+    asset: {fileID: 2800000, guid: 706a6ee1f29714d49ab4669d1a88530d, type: 3}
+    order: 0
+  - key: Content/Textures/Block/diamond_block
+    asset: {fileID: 2800000, guid: 42950ae197c033943b0cbf3331d2f28c, type: 3}
+    order: 0
+  - key: Content/Textures/Block/diamond_ore
+    asset: {fileID: 2800000, guid: 284a75dc1e062db4e9fd1bbbb1cd4ce3, type: 3}
+    order: 0
+  - key: Content/Textures/Block/dirt
+    asset: {fileID: 2800000, guid: 4730c23e2ec99b541a4094f76d3254e2, type: 3}
+    order: 0
+  - key: Content/Textures/Block/furnace_front
+    asset: {fileID: 2800000, guid: d94c7d29b6be45f419d7a28dcd0f4c40, type: 3}
+    order: 0
+  - key: Content/Textures/Block/furnace_side
+    asset: {fileID: 2800000, guid: 88dbfb167b50f0442a1206b8d2cf1c4a, type: 3}
+    order: 0
+  - key: Content/Textures/Block/furnace_top
+    asset: {fileID: 2800000, guid: 07ffbf2eaa28ed1429127e6755fe1e8f, type: 3}
+    order: 0
+  - key: Content/Textures/Block/glass
+    asset: {fileID: 2800000, guid: f661667fc3f7d174e9cf58304eb08f5a, type: 3}
+    order: 0
+  - key: Content/Textures/Block/gold_block
+    asset: {fileID: 2800000, guid: 06f121ac19ab2d84b9ef8106f64c68eb, type: 3}
+    order: 0
+  - key: Content/Textures/Block/gold_ore
+    asset: {fileID: 2800000, guid: 75a6ee0a0578b1145b1c1823f375b4bd, type: 3}
+    order: 0
+  - key: Content/Textures/Block/grass
+    asset: {fileID: 2800000, guid: b55aa0eb4ff1d8042abcefda9779bcf5, type: 3}
+    order: 0
+  - key: Content/Textures/Block/grass_block_side
+    asset: {fileID: 2800000, guid: 62b2c5bd22101684ebd0984e2fe56b2b, type: 3}
+    order: 0
+  - key: Content/Textures/Block/grass_block_side_overlay
+    asset: {fileID: 2800000, guid: d55299850fda71f4bb99af0df975f930, type: 3}
+    order: 0
+  - key: Content/Textures/Block/grass_block_top
+    asset: {fileID: 2800000, guid: 323ac80b1d6fc534d973c7e0a952e3e7, type: 3}
+    order: 0
+  - key: Content/Textures/Block/gravel
+    asset: {fileID: 2800000, guid: 8a1c27f52f9f50942ba093ba6259a7c3, type: 3}
+    order: 0
+  - key: Content/Textures/Block/gray_wool
+    asset: {fileID: 2800000, guid: 43f1b5fdff485d448b71071a15a49bb3, type: 3}
+    order: 0
+  - key: Content/Textures/Block/green_wool
+    asset: {fileID: 2800000, guid: b3e76c028e96a1f4c92b9ee06c5a2c79, type: 3}
+    order: 0
+  - key: Content/Textures/Block/iron_ore
+    asset: {fileID: 2800000, guid: 467e1b0e5b50ae049b0a3e289db97375, type: 3}
+    order: 0
+  - key: Content/Textures/Block/mossy_cobblestone
+    asset: {fileID: 2800000, guid: d78251730b9ebf84ea23490fcce24246, type: 3}
+    order: 0
+  - key: Content/Textures/Block/netherite_block
+    asset: {fileID: 2800000, guid: 191bc440b90fb0e48ab542ceb39dfcd9, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oak_door_bottom
+    asset: {fileID: 2800000, guid: 32a39fee1bd8bdb4ea1ee407399309cd, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oak_door_top
+    asset: {fileID: 2800000, guid: 78b4e41378e5d7e4fa38cd72aa1b2546, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oak_leaves
+    asset: {fileID: 2800000, guid: 2cbab00e64286f84aa3d917051357c52, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oak_log
+    asset: {fileID: 2800000, guid: ace460acd0d8f144d84a4c57d610cd18, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oak_log_top
+    asset: {fileID: 2800000, guid: d3378402532a1dd4f91f54308b75c25a, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oak_planks
+    asset: {fileID: 2800000, guid: 1fd6b059f6259174d83827702200751b, type: 3}
+    order: 0
+  - key: Content/Textures/Block/obsidian
+    asset: {fileID: 2800000, guid: 5134d89463fc2924dac7b80c5b7e3445, type: 3}
+    order: 0
+  - key: Content/Textures/Block/orange_wool
+    asset: {fileID: 2800000, guid: 3cf7f1b371b7f5944b2b60b5b0f6436b, type: 3}
+    order: 0
+  - key: Content/Textures/Block/oxeye_daisy
+    asset: {fileID: 2800000, guid: 581f1075133d5b8498ceebed9c048be7, type: 3}
+    order: 0
+  - key: Content/Textures/Block/poppy
+    asset: {fileID: 2800000, guid: b5d5eeb59d0e6de46b0796c32a190781, type: 3}
+    order: 0
+  - key: Content/Textures/Block/purple_wool
+    asset: {fileID: 2800000, guid: b8daba3988d61a44fa47ba55fcfcd71f, type: 3}
+    order: 0
+  - key: Content/Textures/Block/red_wool
+    asset: {fileID: 2800000, guid: 55eacba3fc2ab614fb935caced14d5a3, type: 3}
+    order: 0
+  - key: Content/Textures/Block/sand
+    asset: {fileID: 2800000, guid: 6baf19fbd00ceb84885b0c91556c9afb, type: 3}
+    order: 0
+  - key: Content/Textures/Block/sandstone
+    asset: {fileID: 2800000, guid: fd014c0f68f942a4b831880642902d81, type: 3}
+    order: 0
+  - key: Content/Textures/Block/sandstone_bottom
+    asset: {fileID: 2800000, guid: 44c850236c8abd543be646417b009d8d, type: 3}
+    order: 0
+  - key: Content/Textures/Block/sandstone_top
+    asset: {fileID: 2800000, guid: 67196fd4bd2154e4eac039f591ff6070, type: 3}
+    order: 0
+  - key: Content/Textures/Block/snow
+    asset: {fileID: 2800000, guid: e4f811f52e2612a4e88b1d94f3652768, type: 3}
+    order: 0
+  - key: Content/Textures/Block/spruce_leaves
+    asset: {fileID: 2800000, guid: f28cf6d3925cf9241bde24f21ad72219, type: 3}
+    order: 0
+  - key: Content/Textures/Block/spruce_log
+    asset: {fileID: 2800000, guid: 45a754e8084126144a8c62e971f24bdb, type: 3}
+    order: 0
+  - key: Content/Textures/Block/spruce_log_top
+    asset: {fileID: 2800000, guid: 53881deb4d087734f98debb4ae1130c0, type: 3}
+    order: 0
+  - key: Content/Textures/Block/spruce_planks
+    asset: {fileID: 2800000, guid: a089916384f60b74a830d9d8ff4451bc, type: 3}
+    order: 0
+  - key: Content/Textures/Block/stone
+    asset: {fileID: 2800000, guid: 6791f9a024531c34594e7177a84fcf03, type: 3}
+    order: 0
+  - key: Content/Textures/Block/stone_bricks
+    asset: {fileID: 2800000, guid: f601f6cc16f0be941a85efb84310dd27, type: 3}
+    order: 0
+  - key: Content/Textures/Block/tnt_bottom
+    asset: {fileID: 2800000, guid: 7e6ef4d1834b439b92fb0956dd5c2691, type: 3}
+    order: 0
+  - key: Content/Textures/Block/tnt_side
+    asset: {fileID: 2800000, guid: 321c2ed6dbca4ff69ffd6b4abb46170c, type: 3}
+    order: 0
+  - key: Content/Textures/Block/tnt_top
+    asset: {fileID: 2800000, guid: 795e7afa89ae468ea0c25fe3d78b134c, type: 3}
+    order: 0
+  - key: Content/Textures/Block/white_wool
+    asset: {fileID: 2800000, guid: 3c4d6626cd31964469b3f96110ad573a, type: 3}
+    order: 0
+  - key: Content/Textures/Block/yellow_wool
+    asset: {fileID: 2800000, guid: f604c7753a9d71546ab18a5f3988d55a, type: 3}
+    order: 0
+  - key: Content/Textures/Item/apple
+    asset: {fileID: 2800000, guid: 20eba16ecc285734c81e3369de62651c, type: 3}
+    order: 0
+  - key: Content/Textures/Item/bread
+    asset: {fileID: 2800000, guid: 28f093c047b6ff64aace0c51f88792f5, type: 3}
+    order: 0
+  - key: Content/Textures/Item/carrot
+    asset: {fileID: 2800000, guid: 81acaa25a9851c54b9a88db9bdb1bcb1, type: 3}
+    order: 0
+  - key: Content/Textures/Item/coal
+    asset: {fileID: 2800000, guid: 922e77ba02659534dba54a0d670c7c4c, type: 3}
+    order: 0
+  - key: Content/Textures/Item/cooked_beef
+    asset: {fileID: 2800000, guid: 7a948c8078825f046aa87307f5eeb5c3, type: 3}
+    order: 0
+  - key: Content/Textures/Item/cooked_chicken
+    asset: {fileID: 2800000, guid: 2fcc9ae51bd704641a76bb25293b5c11, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond
+    asset: {fileID: 2800000, guid: d4006ec9957f34542ace3d170297bca3, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_axe
+    asset: {fileID: 2800000, guid: 3f81aec37d0e0bb4aaf2195c4a214f21, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_boots
+    asset: {fileID: 2800000, guid: 5befdeb2194fc814fbbd6706f0349c96, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_chestplate
+    asset: {fileID: 2800000, guid: 66c3e0633efe3184298398e84e4ce4bb, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_helmet
+    asset: {fileID: 2800000, guid: 2fbcbb6dc045ef04ba9d86559fa59764, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_leggings
+    asset: {fileID: 2800000, guid: ca0018301972fcf49b64e2409682fc76, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_pickaxe
+    asset: {fileID: 2800000, guid: 0c1643ea935629d44a115ad43560ae66, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_shovel
+    asset: {fileID: 2800000, guid: 82fdde8afc833154bac12322f0ca8b9c, type: 3}
+    order: 0
+  - key: Content/Textures/Item/diamond_sword
+    asset: {fileID: 2800000, guid: 87b433d572966204b951324eee6745f9, type: 3}
+    order: 0
+  - key: Content/Textures/Item/gold_ingot
+    asset: {fileID: 2800000, guid: 5832925e2747a9f4bb45ab286d8fc486, type: 3}
+    order: 0
+  - key: Content/Textures/Item/golden_apple
+    asset: {fileID: 2800000, guid: 22f398ee335b09f43a0132984530a8e1, type: 3}
+    order: 0
+  - key: Content/Textures/Item/golden_boots
+    asset: {fileID: 2800000, guid: e19059cb32505ab4e85f39f37a63133b, type: 3}
+    order: 0
+  - key: Content/Textures/Item/golden_chestplate
+    asset: {fileID: 2800000, guid: e51c38222f9461a44a4158d29ef3593d, type: 3}
+    order: 0
+  - key: Content/Textures/Item/golden_helmet
+    asset: {fileID: 2800000, guid: 0f984124f5e29ac4690ef5a09c02fe9b, type: 3}
+    order: 0
+  - key: Content/Textures/Item/golden_leggings
+    asset: {fileID: 2800000, guid: 2b8f24c99ad7d0848ab9687a576d5511, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_axe
+    asset: {fileID: 2800000, guid: 96d53618b66406e479d646c7e171b5b6, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_boots
+    asset: {fileID: 2800000, guid: 87099a5cf4543c64ca6eb300154d8352, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_chestplate
+    asset: {fileID: 2800000, guid: 4f8478208b1ab834881878c59134c244, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_helmet
+    asset: {fileID: 2800000, guid: 9af64efb3d185af4eb69758d4ed18998, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_ingot
+    asset: {fileID: 2800000, guid: fd6f9dffd8508b0459dd5e5b73f8f3d8, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_leggings
+    asset: {fileID: 2800000, guid: 9e4c1b2eb3802cb439a658883bc159f0, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_pickaxe
+    asset: {fileID: 2800000, guid: 6051198fbcd02504da57467f67b3785a, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_shovel
+    asset: {fileID: 2800000, guid: 1a3f77f8a0803354e8143e50af610b40, type: 3}
+    order: 0
+  - key: Content/Textures/Item/iron_sword
+    asset: {fileID: 2800000, guid: ef8f2d8996cd0f74c8d52850fb5554ab, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_axe
+    asset: {fileID: 2800000, guid: a94a29d28741f2644baa59e61e3d10ff, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_boots
+    asset: {fileID: 2800000, guid: 42c7b3c23202c6446b1de29db010723e, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_chestplate
+    asset: {fileID: 2800000, guid: 8562093d0249b474eb4cdfd7734fdb33, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_helmet
+    asset: {fileID: 2800000, guid: b551ccf56ddff364d9b42fafbfc6503e, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_hoe
+    asset: {fileID: 2800000, guid: 05017133063643840a97f20ac8198dd2, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_leggings
+    asset: {fileID: 2800000, guid: 0569bf9d80670314084384967c035e3f, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_pickaxe
+    asset: {fileID: 2800000, guid: 6a02b6354bc4e5941ba14f459286c498, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_scrap
+    asset: {fileID: 2800000, guid: a147d86bb41cdaf4e8c1c75408a83848, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_shovel
+    asset: {fileID: 2800000, guid: 131aa4cee86af4346b11388f133e7120, type: 3}
+    order: 0
+  - key: Content/Textures/Item/netherite_sword
+    asset: {fileID: 2800000, guid: c66756e233f9a8646b670c6884c79dd4, type: 3}
+    order: 0
+  - key: Content/Textures/Item/oak_door
+    asset: {fileID: 2800000, guid: 152c0fa9d1b7034478981c4ac833a537, type: 3}
+    order: 0
+  - key: Content/Textures/Item/potato
+    asset: {fileID: 2800000, guid: cb3a890b6f9ea204db3f6da14b9dbc6f, type: 3}
+    order: 0
+  - key: Content/Textures/Item/stick
+    asset: {fileID: 2800000, guid: 5f26f105b17805a4f941f888477d632e, type: 3}
+    order: 0
+  - key: Content/Textures/Item/stone_axe
+    asset: {fileID: 2800000, guid: 6b167acb3d95e374f90e374be2d52911, type: 3}
+    order: 0
+  - key: Content/Textures/Item/stone_pickaxe
+    asset: {fileID: 2800000, guid: 52d6c02c532a9234dbca5eb3dabe4560, type: 3}
+    order: 0
+  - key: Content/Textures/Item/stone_shovel
+    asset: {fileID: 2800000, guid: dd59d24763abf8e448cc81dd75b9d507, type: 3}
+    order: 0
+  - key: Content/Textures/Item/stone_sword
+    asset: {fileID: 2800000, guid: e6eb9cc142e0f3a43a24acb18264de00, type: 3}
+    order: 0
+  - key: Content/Textures/Item/wooden_axe
+    asset: {fileID: 2800000, guid: 19260a067ec4a2040a3387ec9b9be78c, type: 3}
+    order: 0
+  - key: Content/Textures/Item/wooden_pickaxe
+    asset: {fileID: 2800000, guid: ca2ae1bf7c947f64f9d8f3c74e5608ef, type: 3}
+    order: 0
+  - key: Content/Textures/Item/wooden_shovel
+    asset: {fileID: 2800000, guid: 22b572782891c494aa2c5762ed1aceac, type: 3}
+    order: 0
+  - key: Content/Textures/Item/wooden_sword
+    asset: {fileID: 2800000, guid: b50b3e34489bf8c4ab67c9a23922d4a0, type: 3}
+    order: 0
+  - key: Content/ui-windows
+    asset: {fileID: 4900000, guid: 4ae3f526e29aec04fad4f4999a1b8549, type: 3}
+    order: 0
+  - key: Content/Worldgen/biomes
+    asset: {fileID: 4900000, guid: 1163a8f774e815b44829e65653846a4a, type: 3}
+    order: 0
+  - key: Materials/Enchantment Glint 3D
+    asset: {fileID: 2100000, guid: d8f71981ce484b7aac182ee12feeffd1, type: 2}
+    order: 0
+  - key: Materials/Enchantment Glint UI
+    asset: {fileID: 2100000, guid: 3e4afb2dd374496ea8feeacf3c57fcac, type: 2}
+    order: 0
+  - key: Materials/Item Voxel Unlit
+    asset: {fileID: 2100000, guid: 1d410337cf75447b983cb11cc521ef19, type: 2}
+    order: 0
+  - key: Materials/Minecraft Item UI
+    asset: {fileID: 2100000, guid: 9ba4ae1b23f14af38ad3b8ce2da4f601, type: 2}
+    order: 0
+  - key: PlayerRendering/PlayerSkin
+    asset: {fileID: 2100000, guid: 44c7cb5c44e7481ebdfbdbcf77c96602, type: 2}
+    order: 0
+  - key: PlayerRendering/PlayerSkin
+    asset: {fileID: 7625936161183172144, guid: 44c7cb5c44e7481ebdfbdbcf77c96602, type: 2}
+    order: 1
+  - key: PlayerRendering/PlayerSkinOverlay
+    asset: {fileID: 2100000, guid: a30d3646dff24489a05e36dafdb72cbb, type: 2}
+    order: 0
+  - key: PlayerRendering/PlayerSkinOverlay
+    asset: {fileID: -2700099777036570843, guid: a30d3646dff24489a05e36dafdb72cbb, type: 2}
+    order: 1
+  - key: Skins/DefaultSkin
+    asset: {fileID: 2800000, guid: 4984efb8afe37734fa6622716741a0dd, type: 3}
+    order: 0
+  - key: Sounds/Blocks/Default
+    asset: {fileID: 8300000, guid: 0838b61a6e508f747802291c713a15c5, type: 3}
+    order: 0
+  - key: Sounds/Blocks/Stone
+    asset: {fileID: 8300000, guid: 2913d02bfef355746988cc9af7695ca5, type: 3}
+    order: 0
+  - key: Sounds/Blocks/Wood
+    asset: {fileID: 8300000, guid: 1959ad65d9124894491e861d2792a775, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/block/chest/open
+    asset: {fileID: 8300000, guid: 2a3690dc361bc6149bbc6d4addee609f, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/block/wooden_door/close
+    asset: {fileID: 8300000, guid: 834cda1407a66ed47b37bb993bb0b4e3, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/block/wooden_door/open
+    asset: {fileID: 8300000, guid: fc70c0c7437cf9345a45fc0fd2cb9bc4, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/damage/fallbig
+    asset: {fileID: 8300000, guid: d99858869b2c3f642894fdaf56445860, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/damage/fallsmall
+    asset: {fileID: 8300000, guid: e3f189337ecb8be46bb42c40234469ba, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/damage/hit1
+    asset: {fileID: 8300000, guid: d64efd23a03461f44a5a0491767b31d5, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/damage/hit2
+    asset: {fileID: 8300000, guid: dcf0afbddd284bc4b8bda5731dd76ac2, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/damage/hit3
+    asset: {fileID: 8300000, guid: 55105eef0fc01014eafe1cd32de8543b, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/grass1
+    asset: {fileID: 8300000, guid: 68ae9589a006a4f4f8f1bdc480cc1b58, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/grass2
+    asset: {fileID: 8300000, guid: 63f979e87b75dae4eaa86aefc9aa18d5, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/grass3
+    asset: {fileID: 8300000, guid: fba354a924860044fb071f92866cdcd3, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/grass4
+    asset: {fileID: 8300000, guid: 770c6ce80a05a5140857b1f0d763cdff, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/gravel1
+    asset: {fileID: 8300000, guid: 31451638d2a06cd40bc85185684db579, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/gravel2
+    asset: {fileID: 8300000, guid: 7e2b416dcfa02204aa565d02613db45d, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/gravel3
+    asset: {fileID: 8300000, guid: e7658b38ffa9b3642b5851636c63f15d, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/gravel4
+    asset: {fileID: 8300000, guid: 5bc13aea20a9d6c4aa74f41de143fe87, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/sand1
+    asset: {fileID: 8300000, guid: 45ecb0fe3a2de5d45b3841b20cbce816, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/sand2
+    asset: {fileID: 8300000, guid: d386fec3aaa6d2649b49f8153172994e, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/sand3
+    asset: {fileID: 8300000, guid: 033ceffc4d9076c47b70c3e344540257, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/sand4
+    asset: {fileID: 8300000, guid: 865a3704d1e16014f92bd24d49a5f2e2, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/stone1
+    asset: {fileID: 8300000, guid: 98f9546b65c350640a496dc207ca04e9, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/stone2
+    asset: {fileID: 8300000, guid: 1ddb04bd29456b240bf69bd6b76b4fb4, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/stone3
+    asset: {fileID: 8300000, guid: 07aa2d54f4304e645bece171e5e9551f, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/stone4
+    asset: {fileID: 8300000, guid: 062e41ee9930f234a8200691c70ac687, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/wood1
+    asset: {fileID: 8300000, guid: cd94264dd79b6714c958f299e42789fd, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/wood2
+    asset: {fileID: 8300000, guid: db6d779b252e3604c85d751e771245fa, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/wood3
+    asset: {fileID: 8300000, guid: 61daba7d6f0903542aa4b61f1a4d619b, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/dig/wood4
+    asset: {fileID: 8300000, guid: d74f78343929dcb4b9eb603f046adc61, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/strong1
+    asset: {fileID: 8300000, guid: 568e6c8d6ec146a42a4fe51f5198d919, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/strong2
+    asset: {fileID: 8300000, guid: a48ce5980f39f244bae51f64ecdada41, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/strong3
+    asset: {fileID: 8300000, guid: 7be6627b186c5c548b8785a68ba5eb0c, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/strong4
+    asset: {fileID: 8300000, guid: 5abd8f1791f173b46b6967a4aa0fbb4c, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/weak1
+    asset: {fileID: 8300000, guid: 74fcfccee83170f4b8e3966744476afb, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/weak2
+    asset: {fileID: 8300000, guid: 96221651d7800814cb7cddb6744afbce, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/weak3
+    asset: {fileID: 8300000, guid: ea38aa1beb7b9b64588bd8a71f4ed5a7, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/entity/player/attack/weak4
+    asset: {fileID: 8300000, guid: 3111c116958bb0e4995c290386357dd5, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/random/click
+    asset: {fileID: 8300000, guid: 42f9632a2fbde5a42a749eeb13f03363, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/random/pop
+    asset: {fileID: 8300000, guid: b04d7f74d054dca49bfe64fc82338a2c, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/random/successful_hit
+    asset: {fileID: 8300000, guid: 6ba734bfd4b5afb45a41a9ac848bb278, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/grass1
+    asset: {fileID: 8300000, guid: eee744b1015ba3c41970bc510d124e91, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/grass2
+    asset: {fileID: 8300000, guid: 501578df17cf0a54682343a55a2a059b, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/grass3
+    asset: {fileID: 8300000, guid: cf1c1db2e5c10514cac67ad252443633, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/grass4
+    asset: {fileID: 8300000, guid: e74c9412ab9c82a4db27af942da7ded2, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/gravel1
+    asset: {fileID: 8300000, guid: 9e36c8acf05d98e4aba69b2aaa8f6645, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/gravel2
+    asset: {fileID: 8300000, guid: 7ba317a25eddd5c41b7b1dad6b9686bb, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/gravel3
+    asset: {fileID: 8300000, guid: 1fef142d3006efa418e27032f6ec412b, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/gravel4
+    asset: {fileID: 8300000, guid: 96e5bafbba4a95d4eb3849aa81d54ca1, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/sand1
+    asset: {fileID: 8300000, guid: 3478e3866779caf49a031d5d26e08732, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/sand2
+    asset: {fileID: 8300000, guid: 0bd39d866b43a0048a85d0f8027ad6d7, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/sand3
+    asset: {fileID: 8300000, guid: 6b274171fcae0634f953ac07c41859e0, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/sand4
+    asset: {fileID: 8300000, guid: c58e9fe1a522e2b4b865e991b3dfbeb4, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/stone1
+    asset: {fileID: 8300000, guid: a5f53735ad1634649938129516cdcfaf, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/stone2
+    asset: {fileID: 8300000, guid: 56b6a89d21f20d94385ea575d710398d, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/stone3
+    asset: {fileID: 8300000, guid: c8d9fc142ed7471409c6c630dff23242, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/stone4
+    asset: {fileID: 8300000, guid: 4082153755233b74694c7f4a31e9ce7e, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/wood1
+    asset: {fileID: 8300000, guid: af3886bafb7130d4ebf034dbee7552f5, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/wood2
+    asset: {fileID: 8300000, guid: d2123aad914190e4db1bf76161848a6f, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/wood3
+    asset: {fileID: 8300000, guid: 436754709388e1d42ab3aad3aa194daa, type: 3}
+    order: 0
+  - key: Sounds/Minecraft116/step/wood4
+    asset: {fileID: 8300000, guid: ed10b60b98db95842b281d2a5974e0af, type: 3}
+    order: 0

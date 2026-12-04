@@ -1,0 +1,82 @@
+{
+  "id": "voxalon-intro",
+  "version": 3,
+  "tutorialHintI18n": {
+    "ru": "H — курсор",
+    "en": "H — cursor"
+  },
+  "steps": [
+    {
+      "id": "move",
+      "textI18n": {
+        "ru": "Осмотритесь и пройдите 8 блоков клавишами WASD. Пробел — прыжок.",
+        "en": "Look around and walk 8 blocks with WASD. Press Space to jump."
+      },
+      "mobileTextI18n": {
+        "ru": "Осмотритесь и пройдите 8 блоков джойстиком слева. Прыгайте круглой кнопкой.",
+        "en": "Look around and walk 8 blocks with the left joystick. Use the round jump button."
+      },
+      "condition": "move_distance",
+      "amount": 8
+    },
+    {
+      "id": "resource",
+      "textI18n": {
+        "ru": "Добудьте уголь. Наведите прицел на угольную руду и удерживайте левую кнопку мыши.",
+        "en": "Mine coal. Aim at coal ore and hold the left mouse button."
+      },
+      "mobileTextI18n": {
+        "ru": "Добудьте уголь. Наведите прицел на руду и удерживайте палец или кнопку поломки.",
+        "en": "Mine coal. Aim at the ore and hold your finger or the break button."
+      },
+      "condition": "inventory_item",
+      "itemIds": [1802],
+      "amount": 1
+    },
+    {
+      "id": "sell",
+      "textI18n": {
+        "ru": "Продайте добытый уголь скупщику. Откройте его клавишей B и подтвердите продажу.",
+        "en": "Sell the mined coal to the Buyer. Open it with B and confirm the sale."
+      },
+      "mobileTextI18n": {
+        "ru": "Продайте добытый уголь скупщику. Нажмите кнопку «Скупщик» и подтвердите продажу.",
+        "en": "Sell the mined coal to the Buyer. Tap the Buyer button and confirm the sale."
+      },
+      "condition": "shop_action",
+      "windowId": "shop.sell",
+      "listingId": "coal"
+    },
+    {
+      "id": "core",
+      "textI18n": {
+        "ru": "Купите Малый регион (Золотое ядро) в магазине (N) за 100 монет. Ядро любого размера подойдёт для защиты базы.",
+        "en": "Buy the Small Region (Gold Core) in the Shop (N) for 100 coins. Any Region Core tier can protect your base."
+      },
+      "mobileTextI18n": {
+        "ru": "Купите Малый регион (Золотое ядро) в магазине за 100 монет. Нажмите кнопку «Магазин». Ядро защитит базу.",
+        "en": "Buy the Small Region (Gold Core) in the Shop for 100 coins. Tap the Shop button. The Core protects your base."
+      },
+      "condition": "inventory_region_core",
+      "amount": 1
+    },
+    {
+      "id": "place_core",
+      "textI18n": {
+        "ru": "Отойдите от Спавна и установите Ядро региона в центре будущей базы.",
+        "en": "Leave Spawn and place the Region Core at the center of your future base."
+      },
+      "condition": "region_created"
+    },
+    {
+      "id": "chest",
+      "textI18n": {
+        "ru": "Срубите дерево, сделайте восемь досок и скрафтите сундук для хранения ресурсов на базе.",
+        "en": "Collect wood, make eight planks, and craft a chest to store resources at your base."
+      },
+      "condition": "inventory_item",
+      "itemIds": [17],
+      "amount": 1
+    }
+  ]
+}

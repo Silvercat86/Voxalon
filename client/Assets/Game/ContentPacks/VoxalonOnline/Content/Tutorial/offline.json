@@ -1,0 +1,53 @@
+{
+  "packId": "voxalon-offline-intro",
+  "packVersion": 2,
+  "steps": [
+    {
+      "id": "move",
+      "textI18n": {
+        "ru": "Осмотритесь и пройдите 8 блоков клавишами WASD. Пробел — прыжок.",
+        "en": "Look around and walk 8 blocks with WASD. Press Space to jump."
+      },
+      "condition": "move_distance",
+      "amount": 8
+    },
+    {
+      "id": "inventory",
+      "textI18n": {
+        "ru": "Откройте инвентарь клавишей E. Здесь лежат предметы и доступны рецепты.",
+        "en": "Open your inventory with E. Your items and crafting recipes are here."
+      },
+      "condition": "open_inventory"
+    },
+    {
+      "id": "wood",
+      "textI18n": {
+        "ru": "Добудьте древесину дерева. Удерживайте левую кнопку мыши на стволе.",
+        "en": "Collect a tree log. Hold the left mouse button on its trunk."
+      },
+      "condition": "inventory_item",
+      "itemIds": [5, 20, 23, 26],
+      "amount": 1
+    },
+    {
+      "id": "planks",
+      "textI18n": {
+        "ru": "Откройте крафт и сделайте восемь досок из древесины.",
+        "en": "Open crafting and turn logs into eight planks."
+      },
+      "condition": "inventory_item",
+      "itemIds": [7, 21, 24, 27],
+      "amount": 8
+    },
+    {
+      "id": "chest",
+      "textI18n": {
+        "ru": "Сделайте сундук из восьми досок. В нём можно хранить собранные ресурсы.",
+        "en": "Craft a chest from eight planks to store the resources you collect."
+      },
+      "condition": "inventory_item",
+      "itemIds": [17],
+      "amount": 1
+    }
+  ]
+}

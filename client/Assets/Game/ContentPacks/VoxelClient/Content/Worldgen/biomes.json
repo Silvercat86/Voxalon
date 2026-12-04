@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "biomes": [
+    {
+      "key": "minecraft:plains",
+      "name": "Plains",
+      "solidGroundHeight": 60,
+      "noiseOctaves": [{ "noiseType": "Perlin", "frequency": 0.01, "amplitude": 20 }],
+      "surface": { "topBlock": "minecraft:grass_block", "underBlock": "minecraft:dirt", "baseBlock": "minecraft:stone" },
+      "trees": { "treeZoneScale": 2.7, "treeZoneThreshold": 0.75, "treePlacementScale": 10, "treePlacementThreshold": 0.8, "entries": [{ "treeType": "Oak", "trunkBlock": "minecraft:oak_log", "leavesBlock": "minecraft:oak_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 8 }, { "treeType": "Birch", "trunkBlock": "minecraft:birch_log", "leavesBlock": "minecraft:birch_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 8 }] },
+      "lodes": [
+        { "name": "Coal ore", "block": "minecraft:coal_ore", "minHeight": 5, "maxHeight": 110, "attemptsPerChunk": 40, "veinLength": 7 },
+        { "name": "Iron ore", "block": "minecraft:iron_ore", "minHeight": 5, "maxHeight": 80, "attemptsPerChunk": 32, "veinLength": 6 },
+        { "name": "Gold ore", "block": "minecraft:gold_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 8, "veinLength": 5 },
+        { "name": "Diamond ore", "block": "minecraft:diamond_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 4, "veinLength": 4 }
+      ]
+    },
+    {
+      "key": "minecraft:forest",
+      "name": "Forest",
+      "solidGroundHeight": 60,
+      "noiseOctaves": [{ "noiseType": "Perlin", "frequency": 0.01, "amplitude": 20 }],
+      "surface": { "topBlock": "minecraft:grass_block", "underBlock": "minecraft:dirt", "baseBlock": "minecraft:stone" },
+      "trees": { "treeZoneScale": 1.2, "treeZoneThreshold": 0.176, "treePlacementScale": 10, "treePlacementThreshold": 0.81, "entries": [{ "treeType": "Oak", "trunkBlock": "minecraft:oak_log", "leavesBlock": "minecraft:oak_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 8 }, { "treeType": "Birch", "trunkBlock": "minecraft:birch_log", "leavesBlock": "minecraft:birch_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 8 }, { "treeType": "DarkOak", "trunkBlock": "minecraft:dark_oak_log", "leavesBlock": "minecraft:dark_oak_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 10 }] },
+      "lodes": [
+        { "name": "Coal ore", "block": "minecraft:coal_ore", "minHeight": 5, "maxHeight": 110, "attemptsPerChunk": 40, "veinLength": 7 },
+        { "name": "Iron ore", "block": "minecraft:iron_ore", "minHeight": 5, "maxHeight": 80, "attemptsPerChunk": 32, "veinLength": 6 },
+        { "name": "Gold ore", "block": "minecraft:gold_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 8, "veinLength": 5 },
+        { "name": "Diamond ore", "block": "minecraft:diamond_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 4, "veinLength": 4 }
+      ]
+    },
+    {
+      "key": "minecraft:desert",
+      "name": "Desert",
+      "solidGroundHeight": 60,
+      "noiseOctaves": [{ "noiseType": "Perlin", "frequency": 0.01, "amplitude": 20 }],
+      "surface": { "topBlock": "minecraft:sand", "underBlock": "minecraft:sand", "baseBlock": "minecraft:stone" },
+      "trees": { "treeZoneScale": 1.2, "treeZoneThreshold": 0.674, "treePlacementScale": 10, "treePlacementThreshold": 0.81, "entries": [{ "treeType": "Cactus", "trunkBlock": "minecraft:cactus", "leavesBlock": "minecraft:cactus", "minTrunkHeight": 3, "maxTrunkHeight": 5 }] },
+      "lodes": [
+        { "name": "Coal ore", "block": "minecraft:coal_ore", "minHeight": 5, "maxHeight": 110, "attemptsPerChunk": 40, "veinLength": 7 },
+        { "name": "Iron ore", "block": "minecraft:iron_ore", "minHeight": 5, "maxHeight": 80, "attemptsPerChunk": 32, "veinLength": 6 },
+        { "name": "Gold ore", "block": "minecraft:gold_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 8, "veinLength": 5 },
+        { "name": "Diamond ore", "block": "minecraft:diamond_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 4, "veinLength": 4 }
+      ]
+    },
+    {
+      "key": "minecraft:taiga",
+      "name": "Taiga",
+      "solidGroundHeight": 60,
+      "noiseOctaves": [{ "noiseType": "Perlin", "frequency": 0.01, "amplitude": 20 }],
+      "surface": { "topBlock": "minecraft:grass_block", "underBlock": "minecraft:dirt", "baseBlock": "minecraft:stone" },
+      "trees": { "treeZoneScale": 1.2, "treeZoneThreshold": 0.176, "treePlacementScale": 10, "treePlacementThreshold": 0.81, "entries": [{ "treeType": "Fir", "trunkBlock": "minecraft:spruce_log", "leavesBlock": "minecraft:spruce_leaves", "minTrunkHeight": 10, "maxTrunkHeight": 15 }] },
+      "lodes": [
+        { "name": "Coal ore", "block": "minecraft:coal_ore", "minHeight": 5, "maxHeight": 110, "attemptsPerChunk": 40, "veinLength": 7 },
+        { "name": "Iron ore", "block": "minecraft:iron_ore", "minHeight": 5, "maxHeight": 80, "attemptsPerChunk": 32, "veinLength": 6 },
+        { "name": "Gold ore", "block": "minecraft:gold_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 8, "veinLength": 5 },
+        { "name": "Diamond ore", "block": "minecraft:diamond_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 4, "veinLength": 4 }
+      ]
+    },
+    {
+      "key": "minecraft:mountains",
+      "name": "Mountains",
+      "solidGroundHeight": 60,
+      "noiseOctaves": [{ "noiseType": "Perlin", "frequency": 0.06, "amplitude": 20 }],
+      "surface": { "topBlock": "minecraft:grass_block", "underBlock": "minecraft:dirt", "baseBlock": "minecraft:stone" },
+      "trees": { "treeZoneScale": 3.09, "treeZoneThreshold": 0.75, "treePlacementScale": 10, "treePlacementThreshold": 0.8, "entries": [{ "treeType": "Oak", "trunkBlock": "minecraft:oak_log", "leavesBlock": "minecraft:oak_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 8 }, { "treeType": "Birch", "trunkBlock": "minecraft:birch_log", "leavesBlock": "minecraft:birch_leaves", "minTrunkHeight": 5, "maxTrunkHeight": 8 }] },
+      "lodes": [
+        { "name": "Coal ore", "block": "minecraft:coal_ore", "minHeight": 5, "maxHeight": 110, "attemptsPerChunk": 40, "veinLength": 7 },
+        { "name": "Iron ore", "block": "minecraft:iron_ore", "minHeight": 5, "maxHeight": 80, "attemptsPerChunk": 32, "veinLength": 6 },
+        { "name": "Gold ore", "block": "minecraft:gold_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 8, "veinLength": 5 },
+        { "name": "Diamond ore", "block": "minecraft:diamond_ore", "minHeight": 1, "maxHeight": 20, "attemptsPerChunk": 4, "veinLength": 4 }
+      ]
+    }
+  ],
+  "specialBiomes": []
+}

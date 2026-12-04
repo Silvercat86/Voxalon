@@ -1,0 +1,352 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1b5c9a31937130479cc359ebb34a89c, type: 3}
+  m_Name: GameAssetOwnershipManifest
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::GameAssetOwnershipManifest
+  rules:
+  - path: Assets/Game/Scenes/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Materials/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Prefabs/
+    exactPath: 0
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Game/Shaders/
+    exactPath: 0
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Game/Textures/
+    exactPath: 0
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Game/GameDefinitions/Shared/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/GeometryPlayground/
+    exactPath: 0
+    owner: GeometryPlayground
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/TopDownPlayground/
+    exactPath: 0
+    owner: TopDownPlayground
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/DigThrough/
+    exactPath: 0
+    owner: DigThrough
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/VoxalonOnline/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/DigThrough.asset
+    exactPath: 1
+    owner: DigThrough
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/VoxalonOnline.asset
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/GameDefinitions/
+    exactPath: 0
+    owner: unclassified
+    allowedProducts: []
+  - path: Assets/Game/ContentPacks/VoxelClient/
+    exactPath: 0
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Game/ContentPacks/VoxalonOnline/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/ClientGames/GeometryPlayground/
+    exactPath: 0
+    owner: GeometryPlayground
+    allowedProducts: []
+  - path: Assets/Game/Scripts/ClientGames/TopDownPlayground/
+    exactPath: 0
+    owner: TopDownPlayground
+    allowedProducts: []
+  - path: Assets/Game/Scripts/ClientGames/VoxalonOnline/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/DigThrough/
+    exactPath: 0
+    owner: DigThrough
+    allowedProducts: []
+  - path: Assets/Game/Scripts/ClientGames/
+    exactPath: 0
+    owner: unclassified
+    allowedProducts: []
+  - path: Assets/Game/Scripts/
+    exactPath: 0
+    owner: unclassified
+    allowedProducts: []
+  - path: Assets/Game/
+    exactPath: 0
+    owner: unclassified
+    allowedProducts: []
+  - path: Assets/Game/Scripts/GameFramework/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/ClientUi/ClientGameUiThemeDefinition.cs
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Presentation/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Domain/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/World/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/WorldCore/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Sessions/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Networking/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Transport/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Application/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Player/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Inventory/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Platform/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Inventory/InfoPanel.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Inventory/InventorySlot.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Inventory/MinecraftItemGraphic.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Inventory/Crafting/CraftingTradeView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ContainerGridBuilder.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ContainerScrollGridBuilder.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ContainerSlotView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ContainerWindowView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ServerBrowserView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ServerCatalogView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ServerEventUiView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ServerPrimitiveView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ServerUiHost.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/ChatPlayerListView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/FirstSessionOnboardingView.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/UI/UiWindowCatalog.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Game/Scripts/Platform/OnlineAdController.cs
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Content/Gui/CustomGui/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Content/Tutorial/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Content/ui-windows.json
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Skins/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/PlayerRendering/
+    exactPath: 0
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Materials/Minecraft Item UI.mat
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Materials/Enchantment Glint UI.mat
+    exactPath: 1
+    owner: VoxalonOnline
+    allowedProducts: []
+  - path: Assets/Resources/Content/
+    exactPath: 0
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Resources/Sounds/
+    exactPath: 0
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Resources/Materials/Item Voxel Unlit.mat
+    exactPath: 1
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Resources/Materials/Enchantment Glint 3D.mat
+    exactPath: 1
+    owner: VoxelClient
+    allowedProducts:
+    - DigThrough
+    - VoxalonOnline
+  - path: Assets/Game/Resources/GameProductCatalog.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Resources/GameProductSettings.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Game/Resources/Fonts/Minecraft/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/PluginYourGames/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/Settings/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/
+    exactPath: 0
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop
+      Shadow.mat
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []
+  - path: Assets/TextMesh Pro/Resources/TMP Settings.asset
+    exactPath: 1
+    owner: shared
+    allowedProducts: []

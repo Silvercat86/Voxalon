@@ -1,0 +1,14 @@
+{
+  "cases": [
+    { "name": "hand + dirt", "block": { "breakTime": 0.75, "effectiveTool": "Shovel" }, "item": {}, "expected": { "canHarvestLoot": true, "isEffectiveTool": false, "requiredBreakDuration": 0.75 } },
+    { "name": "hand + stone", "block": { "breakTime": 7, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 1 }, "item": {}, "expected": { "canHarvestLoot": false, "isEffectiveTool": false, "requiredBreakDuration": 7 } },
+    { "name": "wooden pickaxe + stone", "block": { "breakTime": 7, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 1 }, "item": { "tool": "Pickaxe", "miningSpeed": 2, "miningLevel": 1 }, "expected": { "canHarvestLoot": true, "isEffectiveTool": true, "requiredBreakDuration": 3.5 } },
+    { "name": "axe + stone", "block": { "breakTime": 7, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 1 }, "item": { "tool": "Axe", "miningSpeed": 2, "miningLevel": 1 }, "expected": { "canHarvestLoot": false, "isEffectiveTool": false, "requiredBreakDuration": 7 } },
+    { "name": "pickaxe below required level", "block": { "breakTime": 15, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 2 }, "item": { "tool": "Pickaxe", "miningSpeed": 2, "miningLevel": 1 }, "expected": { "canHarvestLoot": false, "isEffectiveTool": true, "requiredBreakDuration": 7.5 } },
+    { "name": "sufficient pickaxe", "block": { "breakTime": 15, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 2 }, "item": { "tool": "Pickaxe", "miningSpeed": 4, "miningLevel": 2 }, "expected": { "canHarvestLoot": true, "isEffectiveTool": true, "requiredBreakDuration": 3.75 } },
+    { "name": "very fast tool", "block": { "breakTime": 250, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 4 }, "item": { "tool": "Pickaxe", "miningSpeed": 8, "miningLevel": 4 }, "expected": { "canHarvestLoot": true, "isEffectiveTool": true, "requiredBreakDuration": 31.25 } },
+    { "name": "efficiency II pickaxe + stone", "block": { "breakTime": 7, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 1 }, "item": { "tool": "Pickaxe", "miningSpeed": 2, "miningLevel": 1, "efficiencyLevel": 2 }, "expected": { "canHarvestLoot": true, "isEffectiveTool": true, "requiredBreakDuration": 1 } },
+    { "name": "efficiency IV axe + stone", "block": { "breakTime": 7, "requiredTool": "Pickaxe", "effectiveTool": "Pickaxe", "requiredMiningLevel": 1 }, "item": { "tool": "Axe", "miningSpeed": 8, "miningLevel": 4, "efficiencyLevel": 4 }, "expected": { "canHarvestLoot": false, "isEffectiveTool": false, "requiredBreakDuration": 7 } },
+    { "name": "unbreakable block", "block": { "breakTime": -1 }, "item": {}, "expected": { "canHarvestLoot": false, "isEffectiveTool": false, "requiredBreakDuration": -1 } }
+  ]
+}

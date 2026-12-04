@@ -1,0 +1,9 @@
+{
+  "name": "Game.Presentation",
+  "rootNamespace": "MineOnline.Presentation",
+  "references": [
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true
+}

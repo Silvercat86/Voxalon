@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "entryPoints": [
+    {
+      "id": "server.menu.open",
+      "template": "hud_button",
+      "zone": "top_right_actions",
+      "order": 130,
+      "priority": 50,
+      "text": "Сервер",
+      "textI18n": { "ru": "Сервер", "en": "Server" },
+      "icon": "",
+      "behavior": "navigate",
+      "targetWindowId": "server.menu",
+      "recommendedHotkey": ""
+    }
+  ],
+  "windows": [
+    {
+      "id": "server.menu",
+      "template": "primitive_canvas",
+      "title": "Серверное меню",
+      "titleI18n": { "ru": "Серверное меню", "en": "Server menu" },
+      "size": "normal",
+      "summary": "",
+      "items": [],
+      "primitives": [
+        { "id": "background", "kind": "panel", "x": 35, "y": 100, "width": 1170, "height": 560,
+          "text": "", "color": "#202934EE", "fontSize": 0 },
+        { "id": "intro", "kind": "text", "x": 65, "y": 125, "width": 1080, "height": 90,
+          "text": "Это окно целиком описано сервером.",
+          "textI18n": { "ru": "Это окно целиком описано сервером.", "en": "This window is fully defined by the server." },
+          "color": "#FFFFFFFF", "fontSize": 30, "align": "left" },
+        { "id": "regions", "kind": "button", "x": 65, "y": 260, "width": 440, "height": 90,
+          "text": "Мои регионы", "textI18n": { "ru": "Мои регионы", "en": "My regions" },
+          "fontSize": 30, "enabled": true, "behavior": "navigate", "targetWindowId": "server.regions" }
+      ]
+    },
+    {
+      "id": "server.regions",
+      "template": "primitive_canvas",
+      "title": "Мои регионы",
+      "titleI18n": { "ru": "Мои регионы", "en": "My regions" },
+      "size": "normal",
+      "summary": "",
+      "items": [],
+      "primitives": [
+        { "id": "back", "kind": "button", "x": 45, "y": 115, "width": 240, "height": 75,
+          "text": "Назад", "textI18n": { "ru": "Назад", "en": "Back" },
+          "fontSize": 28, "enabled": true, "behavior": "navigate", "targetWindowId": "server.menu" },
+        { "id": "status", "kind": "button", "x": 45, "y": 235, "width": 500, "height": 90,
+          "text": "Показать число регионов",
+          "textI18n": { "ru": "Показать число регионов", "en": "Show region count" },
+          "fontSize": 26, "enabled": true, "behavior": "server", "actionId": "region.status", "selection": "" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Game.VoxalonOnline",
+  "rootNamespace": "MineOnline.ClientGames.VoxalonOnline",
+  "references": [
+    "Game.Runtime"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "CLIENT_GAME_VOXALONONLINE || UNITY_EDITOR"
+  ]
+}

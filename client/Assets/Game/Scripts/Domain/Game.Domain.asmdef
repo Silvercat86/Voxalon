@@ -1,0 +1,6 @@
+{
+  "name": "Game.Domain",
+  "rootNamespace": "MineOnline.Domain",
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

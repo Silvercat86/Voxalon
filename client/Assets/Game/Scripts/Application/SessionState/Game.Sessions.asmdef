@@ -1,0 +1,8 @@
+{
+  "name": "Game.Sessions",
+  "rootNamespace": "MineOnline.Sessions",
+  "references": [
+    "Game.Domain"
+  ],
+  "autoReferenced": true
+}

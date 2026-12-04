@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b91dd07ff52cb6a4a85b70b8a6bd5fc0, type: 3}
+  m_Name: GeometryPlayground
+  m_EditorClassIdentifier: Game.Runtime::ClientGameProductDefinition
+  productId: GeometryPlayground
+  displayName: Geometry Playground
+  runtimePackage: {fileID: 11400000, guid: b647210c9d839e547807e0b90f8f6824, type: 2}

@@ -1,0 +1,16 @@
+{
+  "name": "Game.GeometryPlayground",
+  "rootNamespace": "MineOnline.ClientGames.GeometryPlayground",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "CLIENT_GAME_GEOMETRYPLAYGROUND || UNITY_EDITOR"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

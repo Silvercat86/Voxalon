@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "mines": [
+    {
+      "id": "fixture:auto_mine",
+      "bounds": {
+        "minX": 0,
+        "maxX": 12,
+        "minZ": 0,
+        "maxZ": 12,
+        "bottomY": 10,
+        "height": 8
+      },
+      "exit": {
+        "x": 6.5,
+        "y": 19,
+        "z": -2.5
+      },
+      "refreshIntervalSeconds": 600,
+      "composition": [
+        {
+          "blockId": 2,
+          "percent": 25
+        },
+        {
+          "blockId": 8,
+          "percent": 25
+        },
+        {
+          "blockId": 13,
+          "percent": 15
+        },
+        {
+          "blockId": 12,
+          "percent": 15
+        },
+        {
+          "blockId": 18,
+          "percent": 10
+        },
+        {
+          "blockId": 19,
+          "percent": 10
+        }
+      ]
+    }
+  ]
+}

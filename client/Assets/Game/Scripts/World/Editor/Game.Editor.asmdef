@@ -1,0 +1,11 @@
+{
+  "name": "Game.Editor",
+  "rootNamespace": "MineOnline.Editor",
+  "references": [
+    "Game.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

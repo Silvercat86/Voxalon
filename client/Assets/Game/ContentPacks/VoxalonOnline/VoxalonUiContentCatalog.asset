@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bccadc3e328bc0248a7fe3ad67cf86f3, type: 3}
+  m_Name: VoxalonUiContentCatalog
+  m_EditorClassIdentifier: Game.Runtime::GameContentCatalog
+  entries:
+  - key: Content/Gui/CustomGui/Hud/Primitives/meteor_arrow
+    asset: {fileID: 2800000, guid: 972098d9af66456e838fe95fe57303fd, type: 3}
+    order: 0
+  - key: Content/Gui/CustomGui/Hud/Primitives/meteor_arrow
+    asset: {fileID: 21300000, guid: 972098d9af66456e838fe95fe57303fd, type: 3}
+    order: 1
+  - key: Content/Gui/CustomGui/voxalon_logo
+    asset: {fileID: 2800000, guid: 7f0ab8cf859645c69ad142eee515e1f1, type: 3}
+    order: 0
+  - key: Content/Tutorial/offline
+    asset: {fileID: 4900000, guid: 5c1c37f021574e48af9254dca7291f31, type: 3}
+    order: 0

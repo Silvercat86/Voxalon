@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "fuels": [
+    { "itemId": 1802, "burnTimeMs": 80000 },
+    { "itemId": 5, "burnTimeMs": 15000 },
+    { "itemId": 20, "burnTimeMs": 15000 },
+    { "itemId": 23, "burnTimeMs": 15000 },
+    { "itemId": 26, "burnTimeMs": 15000 },
+    { "itemId": 7, "burnTimeMs": 15000 },
+    { "itemId": 21, "burnTimeMs": 15000 },
+    { "itemId": 24, "burnTimeMs": 15000 },
+    { "itemId": 27, "burnTimeMs": 15000 }
+  ]
+}

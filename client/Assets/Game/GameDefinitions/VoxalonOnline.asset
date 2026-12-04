@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ffe632d22e9481c8e597ec674e0f30d, type: 3}
+  m_Name: VoxalonOnline
+  m_EditorClassIdentifier: Game.VoxalonOnline::VoxalonOnlineGameDefinition
+  productId: VoxalonOnline
+  displayName:
+  runtimePackage: {fileID: 11400000, guid: 9cf91b3fb662fc1499067a5bf48b2b85, type: 2}
+  productContent: {fileID: 11400000, guid: 47660af938201e848991d78ea8d2e613, type: 2}

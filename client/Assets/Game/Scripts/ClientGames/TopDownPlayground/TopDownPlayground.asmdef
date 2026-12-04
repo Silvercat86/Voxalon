@@ -1,0 +1,12 @@
+{
+  "name": "Game.TopDownPlayground",
+  "rootNamespace": "MineOnline.ClientGames.TopDownPlayground",
+  "references": [
+    "Game.Runtime",
+    "Game.UI"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "CLIENT_GAME_TOPDOWN || UNITY_EDITOR"
+  ]
+}

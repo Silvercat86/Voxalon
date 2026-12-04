@@ -1,0 +1,9 @@
+{
+  "name": "Game.Networking",
+  "rootNamespace": "MineOnline.Networking",
+  "references": [
+    "Game.Domain",
+    "Game.World"
+  ],
+  "autoReferenced": true
+}

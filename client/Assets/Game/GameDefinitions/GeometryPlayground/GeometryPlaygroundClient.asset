@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbf49c1c49a34768ae62ba962f425680, type: 3}
+  m_Name: GeometryPlaygroundClient
+  m_EditorClassIdentifier: Game.Runtime::ClientGameDefinition
+  displayName: Geometry Playground
+  runtimePrefab: {fileID: 6175618072103575464, guid: 36c12ca6c77edc24aac0048122d150b0, type: 3}
+  uiTheme: {fileID: 11400000, guid: 1bd9006325c441c38806c4dea6cfe233, type: 2}
+  requiredCapabilities: 0
+  desktopControlsHint: "WASD \u2014 move \xB7 mouse \u2014 look \xB7 Space \u2014
+    jump\nE \u2014 activate the red switch \xB7 Escape \u2014 return to menu"
+  touchControlsHint: This sample currently uses keyboard and mouse controls.

@@ -1,0 +1,17 @@
+{
+  "name": "Game.DigThrough",
+  "rootNamespace": "MineOnline.DigThrough",
+  "references": [
+    "Game.Runtime",
+    "Game.World",
+    "Game.Domain",
+    "Game.Sessions",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Unity.InputSystem"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "CLIENT_GAME_DIGTHROUGH || UNITY_EDITOR"
+  ]
+}

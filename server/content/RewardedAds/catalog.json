@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "campaigns": [
+    {
+      "id": "daily_iron_sword",
+      "placementId": "daily-iron-sword",
+      "itemId": 503,
+      "count": 1,
+      "offerIntervalMs": 86400000
+    }
+  ]
+}
+

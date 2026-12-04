@@ -1,0 +1,13 @@
+const { calculateMeleeDamage, canAttackAt, isTargetInMeleeReach, hasVoxelLineOfSight } = require("../dist/combat-rules");
+if (canAttackAt(100, 599, 500)) throw new Error("Cooldown must reject early attack");
+if (!canAttackAt(100, 600, 500)) throw new Error("Cooldown boundary must pass");
+if (!isTargetInMeleeReach({x:0,y:0,z:0}, {x:4,y:0,z:0}, 4)) throw new Error("Reach boundary must pass");
+if (isTargetInMeleeReach({x:0,y:0,z:0}, {x:4.01,y:0,z:0}, 4)) throw new Error("Distant target must fail");
+if (!hasVoxelLineOfSight({x:0,y:1,z:0}, {x:3,y:1,z:0}, () => false)) throw new Error("Clear sight must pass");
+if (hasVoxelLineOfSight({x:0,y:1,z:0}, {x:3,y:1,z:0}, x => x === 1)) throw new Error("Wall must block sight");
+if (calculateMeleeDamage(7, 0) !== 7) throw new Error("Unarmored damage mismatch");
+if (calculateMeleeDamage(7, 10) !== 5) throw new Error("Armor reduction mismatch");
+if (calculateMeleeDamage(1, 20) !== 1) throw new Error("Armor must not reduce below one");
+if (calculateMeleeDamage(10, 0, 16) !== 4) throw new Error("Four Protection IV pieces must prevent 64% of damage before integer rounding");
+if (calculateMeleeDamage(10, 0, 30) !== 2) throw new Error("Protection must cap at 80%");
+console.log("Combat cooldown, reach and line-of-sight rules: OK");

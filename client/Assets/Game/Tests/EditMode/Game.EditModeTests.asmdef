@@ -1,0 +1,29 @@
+{
+  "name": "Game.EditModeTests",
+  "rootNamespace": "MineOnline.Tests",
+  "references": [
+    "Game.Domain",
+    "Game.World",
+    "Game.Sessions",
+    "Game.Networking",
+    "Game.Presentation",
+    "Game.UI",
+    "Game.Runtime",
+    "Game.DigThrough",
+    "Game.VoxalonOnline"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

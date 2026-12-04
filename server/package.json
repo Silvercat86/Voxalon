@@ -1,0 +1,50 @@
+{
+  "name": "minecraft-anarchy-server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "control-plane:start": "node dist/control-plane.js",
+    "db:migrate": "node-pg-migrate up -m migrations/control-plane --migrations-schema operations --create-migrations-schema --database-url-var CONTROL_PLANE_MIGRATION_DATABASE_URL --verbose=false",
+    "analytics:report": "node tools/analytics-report.js",
+    "analytics:client-report": "node tools/client-analytics-report.js",
+    "analytics:game-report": "node tools/game-analytics-report.js",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node test/run-suite.js",
+    "test:integration": "npm run build && node test/run-suite.js --integration-only",
+    "test:control-plane": "npm run build && node test/control-plane-readiness.test.js && node test/control-plane-http.test.js",
+    "test:client-analytics": "npm run build && node test/client-analytics.test.js",
+    "webgl:serve": "node tools/serve-webgl.js",
+    "bots": "node tools/bots.js",
+    "load:test": "node tools/load-test.js",
+    "performance:suite": "npm run build && node tools/performance-suite.js",
+    "performance:drops": "npm run build && node tools/drop-benchmark.js",
+    "furnace:benchmark": "npm run build && node tools/furnace-benchmark.js",
+    "furnace:soak": "npm run build && node tools/furnace-soak.js",
+    "furnace:network-soak": "npm run build && node tools/furnace-network-soak.js",
+    "alpha:gate": "node tools/alpha-gate.js",
+    "world:import": "tsx src/world-import.ts",
+    "world:admin-import": "tsx src/admin-chunk-import.ts",
+    "world:admin-replace": "node dist/admin-chunk-import.js",
+    "identity:start": "node dist/identity-service.js",
+    "identity:keygen": "tsx src/identity-keygen.ts",
+    "test:world-package": "node test/world-package.test.js",
+    "test:world-state": "node test/world-state.test.js",
+    "test:spatial-index": "node test/spatial-index.test.js",
+    "test:inventory": "node test/player-inventory.test.js"
+  },
+  "dependencies": {
+    "node-pg-migrate": "^9.0.0",
+    "pg": "^8.23.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/pg": "^8.23.1",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
